@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basic Theory</title>
+
+  <!-- Keep this block the same on every page -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="config.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+  <!-- ============ Page content starts here ============ -->
+
+  <h1>Basic Theory</h1>
+
+  <p>Here we summarise how character theory works for semilinear representations.</p>
+
+  <p>The reference we follow is the paper <a href="https://arxiv.org/abs/2511.04296"> <em>Character Theory for Semilinear Representations</em></a>.</p>
+
+  <hr>
+
+  <p>Suppose that $G$ is a finite group and $L$ is a field of characteristic zero.</p>
+
+  <p>Suppose that $G$ acts on $L$ through some group homomorphism $\sigma \colon G \rightarrow \mathrm{Aut}(L)$.</p>
+
+  <p>Here $\mathrm{Aut}(L)$ denotes the group of field automorphisms of $L$.</p>
+
+  <p>Any semilinear representation of $G$ over $L$ is a direct sum of irreducible semilinear representations, and one would like to list these irreducible semilinear representations.</p>
+
+  <p>The key object is the normal subgroup $H \coloneqq \ker(\sigma \colon G \rightarrow \mathrm{Aut}(L))$.</p>
+
+  <p>Using this, we define the character of a semilinear representation $W$ of $G$ to be
+    $$
+    \chi_W \coloneqq \chi_{W|_H} \colon H \rightarrow L,
+    $$
+    the character of the restriction of $W$ to a linear representation of $H$ over $L$.</p>
+
+  <p>As for usual characters, it turns out that for semilinear representations $W_1, W_2$ of $G$ over $L$,
+    $$
+    \chi_{W_1} = \chi_{W_2} \Leftrightarrow W_1 \cong W_2.
+    $$
+    Thus we just need to list the characters of the irreducible semilinear representations of $G$ over $L$.
+  </p>
+
+  <p>Towards this, there is an action of $G/H$ on the set $\Irr_L(H)$ of irreducible characters of $H$ over $L$, where
+    $$
+        (g * \chi)(h) \coloneqq {}^{g} \chi(g^{-1}hg).
+    $$
+  </p>
+
+  <p>Setting $K \coloneqq L^G$, $L/K$ is automatically Galois, and $\sigma$ induces an isomorphism $G / H \xrightarrow{\sim} \mathrm{Gal}(L/K)$ (the induced action of $\mathrm{Gal}(L/K)$ differs in general from the standard action of $\Gal(L/K)$ on $\Irr_L(H)$).</p>
+
+  <p>The <b>semilinear character table of $G$ over $L$</b> (with respect to the action $\sigma$) is the character table of $H$ over $L$, with some additional data. It is this extra information that allows one to read off characters of the irreducible semilinear representations of $G$ over $L$.</p>
+
+  <p>The first piece of data is the set of orbits under the $\Gal(L/K)$ action on $\Irr_L(H)$.</p>
+
+  <p>The second piece of data is for each orbit, a number $m(\chi)$, called the semilinear Schur index of that orbit.</p>
+
+  <p>
+    For example, if $G = C_8 = \langle x \rangle$ acts on $\mathbb{C}$ via the map $\sigma \colon C_8 \rightarrow \Gal(\C / \R) \subset \Aut(\mathbb{C})$ with $\sigma(x) = \overline{(-)}$, then $H = \langle y \rangle \cong C_4$, for $y \coloneqq x^2$, and the semilinear character table is
+    $$
+    \begin{array}{c|rrrr|cc}
+    C_4 & 1 & y & y^2 & y^3 & & \\
+    \# & 1 & 1 & 1 & 1 & & m(\chi) \\ \hline
+    \chi_1 & 1 & 1 & 1 & 1 & \orbitone{1}{1} \\
+    \chi_{-1} & 1 & -1 & 1 & -1 & \orbitone{1}{2} \\
+    \chi_i & 1 & i & -1 & -i & \orbitone{2}{1}\\
+    \chi_{-i} & 1 & -i & -1 & i
+    \end{array}
+    $$
+  </p>
+
+  <p>The list of characters of the irreducible semilinear representations of $G$ over $L$ consists of simply, for each orbit, $m(\chi)$ copies of the orbit sum.</p>
+
+  <p>
+      For example, in the example above there are three irreducible semilinear representations, with characters 
+    $$
+    \begin{array}{c|rrrr}
+    C_4 & 1 & y & y^2 & y^3 \\ \hline
+    \chi_1 & 1 & 1 & 1 & 1 \\
+    2\chi_{-1} & 2 & -2 & 2 & -2 \\
+    \chi_i + \chi_{-i} & 2 & 0 & -2 & 0
+    \end{array}
+    $$
+  </p>
+
+  <p>
+    In general, the hard part of computing a semilinear character table is to determine the numbers $m(\chi)$.
+  </p>
+
+  <p>
+    All one knows in general is that each $m(\chi)$ divides the order of the stabiliser of $\chi$ in $\Gal(L/K)$.
+  </p>
+
+  <p>
+    Ways to determine the numbers $m(\chi)$ are explored in the examples, and the referenced papers.
+  </p>
+
+  <hr>
+
+  <p>
+    The above theory described what happens for a fixed triple $(G, L, \sigma)$. 
+  </p>
+
+  <p>
+    More generally, one can start with a finite group $G$, and construct a finite family of character tables which cover all possible choices for the pair $(L, \sigma)$.
+  </p>
+
+  <p>
+    For how this works in practice, see any of the examples on <a href="groupsofsmallorder.html">Small Groups</a>.
+  </p>
+
+  <p>
+    It is this finite family of character tables that we associate to any finite group $G$ on this website.
+  </p>
+
+  <p>
+    For example, the tree of semilinear character tables of $Q_8$ is the following.
+  </p>
+
+  <p style="text-align: center;">
+  <a href="/tables_small_groups/table_q8.pdf">
+    <img src="tables_small_groups/table_q8.jpg"
+         alt="Tree of the semilinear character tables of Q8"
+         style="max-width: 80%; height: auto;">
+  </a>
+</p>
+
+  <!-- ============ Page content ends here ============ -->
+</main>
+
+<footer id="site-footer"></footer>
+</body>
+</html>

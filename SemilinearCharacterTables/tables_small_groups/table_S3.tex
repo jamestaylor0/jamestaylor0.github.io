@@ -1,0 +1,77 @@
+\documentclass[border=10pt]{standalone}
+\usepackage{amsmath,amssymb,multirow,array}
+\usepackage[edges]{forest}
+\usetikzlibrary{calc}
+\definecolor{orng}{HTML}{FF7A1A}
+\newcommand{\nt}[1]{\textcolor{orng}{\boldsymbol{#1}}}
+\newcommand{\orb}{\multirow{2}{*}{$\textcolor{orng}{\left.\rule[-1.5ex]{0pt}{4.2ex}\right\}}$}}
+\newcommand{\Q}{\mathbb{Q}}
+\renewcommand{\arraystretch}{1.15}
+\newcommand{\TabA}{$\begin{array}{c|r}
+C_1 & 1 \\
+\# & 1 \\ \hline
+\chi_{1} & 1\end{array}$}
+\newcommand{\TabB}{$\begin{array}{c|rrr|c@{\ }c}
+C_3 & 1 & (123) & (132) &  & m(\chi) \\
+\# & 1 & 1 & 1 &  &  \\ \hline
+\chi_{1} & 1 & 1 & 1 &  & 1 \\
+\chi_{2} & 1 & \zeta_3 & \zeta_3^2 & \orb & \multirow{2}{*}{$1$} \\
+\chi_{3} & 1 & \zeta_3^2 & \zeta_3 & & \end{array}$}
+\newcommand{\TabC}{$\begin{array}{c|rrr|c}
+C_3 & 1 & (123) & (132) & m(\chi) \\
+\# & 1 & 1 & 1 &  \\ \hline
+\chi_{1} & 1 & 1 & 1 & 1 \\
+\chi_{2} & 1 & \zeta_3 & \zeta_3^2 & 1 \\
+\chi_{3} & 1 & \zeta_3^2 & \zeta_3 & 1\end{array}$}
+\newcommand{\TabD}{$\begin{array}{c|rrr|c}
+C_3 & 1 & (123) & (132) & m(\chi) \\
+\# & 1 & 1 & 1 &  \\ \hline
+\chi_{1} & 1 & 1 & 1 & 1 \\
+\chi_{2} & 2 & -1 & -1 & 1\end{array}$}
+\newcommand{\TabE}{$\begin{array}{c|rrr}
+S_3 & 1 & (12) & (123) \\
+\# & 1 & 3 & 2 \\ \hline
+\chi_{1} & 1 & 1 & 1 \\
+\chi_{2} & 1 & -1 & 1 \\
+\chi_{3} & 2 & 0 & -1\end{array}$}
+\begin{document}
+\begin{forest}
+  forked edges,
+  for tree={
+    grow'=east, anchor=west, child anchor=west, parent anchor=east,
+    l sep=9mm, s sep=3.5mm, fork sep=4.5mm,
+    edge={draw=black!70, line width=.7pt},
+    font=\small, align=center,
+  },
+  where n children=0{tier=leaf, draw=black!55, line width=.4pt, inner xsep=5pt, inner ysep=7pt,
+                     font=\footnotesize, fill=white}{},
+  hnode/.style={draw=orng, line width=1.2pt, rounded corners=3pt, inner sep=5pt, fill=orng!8},
+  cond/.style={draw=black!45, rounded corners=3pt, inner sep=4pt, fill=black!4},
+  [{$S_3$}, fill=black, text=white, rounded corners=3pt, inner sep=7pt, font=\Large
+    [{$H = 1$\\[1pt] {\footnotesize $\mathrm{Gal}(L/K) \cong S_3$}}, hnode
+      [{\TabA}]
+    ]
+    [{$H = A_3 \cong C_3$\\[1pt] {\footnotesize $[L:K] = 2$}}, hnode
+      [{$\zeta_3 \in K$}, cond
+        [{\TabB}]
+      ]
+      [{$\zeta_3 \in L$, $\zeta_3 \notin K$}, cond
+        [{\TabC}]
+      ]
+      [{$\zeta_3 \notin L$}, cond
+        [{\TabD}]
+      ]
+    ]
+    [{$H = S_3$\\[1pt] {\footnotesize $L = K$}}, hnode
+      [{\TabE}]
+    ]
+  ]
+  \node[anchor=south west, font=\large\bfseries, inner sep=0pt]
+    at ([yshift=7mm]current bounding box.north west)
+    {The semilinear character tables of $S_3$};
+  \path let \p1=(current bounding box.south west), \p2=(current bounding box.south east) in
+    node[anchor=north west, font=\footnotesize, align=flush left, inner sep=0pt, text=black!75,
+         text width={max(\x2-\x1,11cm)}] at ([yshift=-6mm]\p1)
+    {$S_3$ acts on a field $L$ of characteristic zero through $\sigma\colon S_3 \to \mathrm{Aut}(L)$, with $H = \ker\sigma$ and $K = L^{S_3}$. Each leaf is the character table of $H$ over $L$, with its $\mathrm{Gal}(L/K)$-orbits (\textcolor{orng}{orange} brace) and semilinear Schur indices $m(\chi)$. These are omitted when $H = 1$ or $H = S_3$, where they are trivial.};
+\end{forest}
+\end{document}

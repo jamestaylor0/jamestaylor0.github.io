@@ -1,0 +1,149 @@
+/* Orange and black theme.
+   Change the variables below to restyle the whole site. */
+:root {
+  --bg: #0a0a0b;            /* page background */
+  --surface: #141415;       /* cards, header */
+  --surface-2: #1c1c1e;     /* hover, code */
+  --text: #f3ede4;          /* body text */
+  --muted: #a39c92;         /* secondary text */
+  --rule: #2b2a29;          /* thin lines */
+  --orange: #ff7a1a;        /* the accent */
+  --orange-soft: #ffb170;   /* links, lighter accent */
+  --orange-glow: rgba(255, 122, 26, 0.12);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --width: 51rem;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { font-size: 18px; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--serif);
+  line-height: 1.65;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+::selection { background: var(--orange); color: #000; }
+
+.wrap, main { width: 100%; max-width: var(--width); margin: 0 auto; padding-left: 1.25rem; padding-right: 1.25rem; }
+main { flex: 1; padding-top: 2.5rem; padding-bottom: 4rem; }
+
+/* Header and menu */
+#site-header {
+  background: #000;
+  border-bottom: 1px solid var(--rule);
+  box-shadow: 0 2px 0 var(--orange);
+  min-height: 3.4rem;
+}
+#site-header .wrap {
+  display: flex; flex-wrap: wrap; align-items: baseline;
+  justify-content: space-between; gap: 0.25rem 1.5rem;
+  padding-top: 1rem; padding-bottom: 0.9rem;
+}
+.site-title {
+  font-size: 1.25rem; font-weight: 600; letter-spacing: 0.01em;
+  color: var(--orange); text-decoration: none;
+}
+#site-header nav { display: flex; flex-wrap: wrap; gap: 0.25rem 1.3rem; font-family: var(--sans); font-size: 0.82rem; }
+#site-header nav a {
+  color: var(--muted); text-decoration: none;
+  padding-bottom: 3px; border-bottom: 2px solid transparent;
+}
+#site-header nav a:hover { color: var(--text); }
+#site-header nav a.active { color: var(--text); border-bottom-color: var(--orange); }
+
+/* Text */
+h1, h2, h3, h4 { line-height: 1.25; font-weight: 600; margin: 2em 0 0.6em; }
+h1 { font-size: 2.1rem; margin-top: 0; letter-spacing: -0.01em; }
+h1::after {
+  content: ""; display: block; width: 3.2rem; height: 3px;
+  background: var(--orange); border-radius: 2px; margin-top: 0.55rem;
+}
+h2 { font-size: 1.4rem; color: var(--orange-soft); padding-bottom: 0.3em; border-bottom: 1px solid var(--rule); }
+h3 { font-size: 1.12rem; }
+p, ul, ol, blockquote, pre, table { margin: 0 0 1em; }
+a { color: var(--orange-soft); text-decoration-color: rgba(255, 177, 112, 0.45); text-underline-offset: 3px; }
+a:hover { color: var(--orange); text-decoration-color: var(--orange); }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5em 0; }
+li::marker { color: var(--orange); }
+blockquote { margin-left: 0; padding: 0.1em 1em; border-left: 3px solid var(--orange); color: var(--muted); }
+img { max-width: 100%; }
+.muted { color: var(--muted); }
+
+code {
+  font-family: var(--mono); font-size: 0.84em;
+  background: var(--surface-2); color: var(--orange-soft);
+  padding: 0.1em 0.35em; border-radius: 4px;
+}
+pre {
+  background: var(--surface); border: 1px solid var(--rule); border-left: 3px solid var(--orange);
+  padding: 0.9em 1em; border-radius: 6px; overflow-x: auto; line-height: 1.45;
+}
+pre code { background: none; padding: 0; font-size: 0.78rem; color: var(--text); }
+
+/* Ordinary HTML tables */
+main table { border-collapse: collapse; display: block; overflow-x: auto; max-width: 100%; }
+main th, main td { padding: 0.35em 0.9em; border-bottom: 1px solid var(--rule); text-align: left; }
+main th { border-bottom: 2px solid var(--orange); font-weight: 600; }
+
+/* Math. Wide character tables scroll sideways instead of breaking the page. */
+.katex { font-size: 1.05em; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.5em 0; margin: 0.6em 0 1em; }
+
+/* Collapsible sections: <details><summary>Title</summary> ... </details> */
+.toolbar { display: flex; justify-content: flex-end; gap: 0.5rem; margin: -0.5rem 0 1rem; }
+.toolbar button {
+  font-family: var(--sans); font-size: 0.74rem; color: var(--muted);
+  background: none; border: 1px solid var(--rule); border-radius: 999px;
+  padding: 0.3em 1em; cursor: pointer;
+}
+.toolbar button:hover { color: var(--orange); border-color: var(--orange); }
+
+details {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--orange);
+  border-radius: 8px;
+  margin: 0 0 0.8em;
+  padding-bottom: 0.01px;
+}
+details > summary {
+  cursor: pointer; list-style: none;
+  padding: 0.7em 1em 0.7em 2.3em;
+  position: relative; font-weight: 600; border-radius: 0 8px 8px 0;
+}
+details > summary::-webkit-details-marker { display: none; }
+details > summary::before {
+  content: ""; position: absolute; left: 1em; top: 50%;
+  width: 0.42em; height: 0.42em; margin-top: -0.3em;
+  border-right: 2px solid var(--orange); border-bottom: 2px solid var(--orange);
+  transform: rotate(-45deg); transition: transform 0.15s ease;
+}
+details[open] > summary::before { transform: rotate(45deg); margin-top: -0.4em; }
+details > summary:hover { background: var(--orange-glow); }
+details > summary:focus-visible, .toolbar button:focus-visible, a:focus-visible {
+  outline: 2px solid var(--orange); outline-offset: 2px;
+}
+details[open] > summary { border-bottom: 1px solid var(--rule); border-radius: 0 8px 0 0; margin-bottom: 1em; }
+details > :not(summary) { margin-left: 1.1rem; margin-right: 1.1rem; }
+details details { background: var(--bg); }
+
+/* Footer */
+#site-footer { border-top: 1px solid var(--rule); font-family: var(--sans); font-size: 0.78rem; color: var(--muted); }
+#site-footer .wrap { padding-top: 1rem; padding-bottom: 1.25rem; }
+
+@media (max-width: 600px) { html { font-size: 16px; } }
+
+/* Printing: black on white */
+@media print {
+  :root { --bg: #fff; --surface: #fff; --surface-2: #f3f3f3; --text: #000; --muted: #444; --rule: #ccc; --orange-soft: #000; }
+  #site-header, #site-footer, .toolbar { display: none; }
+}

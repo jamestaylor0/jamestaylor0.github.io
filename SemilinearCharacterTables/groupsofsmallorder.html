@@ -1,0 +1,3368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Groups of Small Order</title>
+
+  <!-- Keep this block the same on every page -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="config.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+  <!-- ============ Page content starts here ============ -->
+
+  <h1>Groups of Small Order</h1>
+
+  <p>On this page we compute the semilinear character tables of some small groups.</p>
+
+  <p>
+    This includes all groups of order $\le 8$.
+  </p>
+
+  <p>
+    When the $\Gal(L/K)$-orbits are all trivial and all $m(\chi) = 1$, we omit these details from the table.
+  </p>
+
+  <p>
+    When $L/K$ has degree two, we also list the <a href = "references.html#type"><em>type</em></a> $\fT(\chi)$ of each irreducible semilinear character.
+  </p>
+
+  <details>
+    <summary>$C_1$</summary>
+
+      <p>
+        Here the only option for $\sigma \colon C_1 \rightarrow \Aut(L)$ is the trivial homomorphism, hence the semilinear character table is simply the ordinary character table of $C_1$ over $L$, namely
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+
+    <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C1.pdf">
+        <img src="tables_small_groups/table_C1.jpg"
+          alt="Tree of the semilinear character tables of C1"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <details>
+    <summary>$C_2$</summary>
+    <p>
+    There are two options for $H$: either $H = 1$ or $H = C_2$.
+</p>
+  <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_2 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_2$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_2$</summary>
+      
+      <p>
+        If $H = C_2$, then $\sigma \colon C_2 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_2$ over $L$, namely
+        $$
+        \begin{array}{c|rr}
+        C_2 & 1 & x\\
+        \# & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 \\
+        \chi_{2} & 1 & -1 \\
+        \end{array}
+        $$
+        where $x$ denotes the non-trivial element of $C_2$.
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C2.pdf">
+        <img src="tables_small_groups/table_C2.jpg"
+          alt="Tree of the semilinear character tables of C2"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <details>
+    <summary>$C_3$</summary>
+
+  <p>
+    Write $C_3 = \langle x \rangle$. There are two options for $H$: either $H = 1$ or $H = C_3$.
+</p>
+  <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_3 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_3$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_3$</summary>
+      
+      <p>
+        If $H = C_3$, then $\sigma \colon C_3 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_3$ over $L$, which splits into two cases:
+        
+
+        <details>
+          <summary>$\bQ(\zeta_3) \subset L$</summary>
+
+          <p>If $L$ contains a primitive third root of $1$, $\zeta_3$, then the character table is
+
+          $$
+        \begin{array}{c|rrr}
+        C_3 & 1 & x & x^2\\
+        \# & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & \zeta_3 & \zeta_3^2 \\
+        \chi_3 & 1 & \zeta_3^2 & \zeta_3 \\
+        \end{array}
+        $$
+        </p>
+
+          </details>
+
+        <details>
+          <summary>$\bQ(\zeta_3) \not\subset L$</summary>
+
+          <p>If $L$ doesn't contain a primitive third root of $1$, then the character table is
+
+          $$
+        \begin{array}{c|rrr}
+        C_3 & 1 & x & x^2\\
+        \# & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 \\
+        \chi_2 & 2 & -1 & -1
+        \end{array}
+        $$
+        </p>
+          </details>
+      </p>
+  </details>
+
+   <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C3.pdf">
+        <img src="tables_small_groups/table_C3.jpg"
+          alt="Tree of the semilinear character tables of C3"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+ <details>
+    <summary>$C_4$</summary>
+
+  <p>
+    Write $C_4 = \langle x \rangle$. There are three options for $H$: $H = 1$, $H = C_2$ or $H = C_4$.
+</p>
+  <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_4 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_4$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_2$</summary>
+      
+      <p>
+        The most interesting case is when $H = C_2 = \langle y \rangle$ where $y \coloneqq x^2$, so $L / K$ has degree two.
+       </p>
+
+        <p>
+        The character table of $H$ over $L$ is
+        $$
+        \begin{array}{c|rr}
+        C_2 & 1 & y\\
+        \# & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 \\
+        \chi_{2} & 1 & -1
+        \end{array}
+        $$
+        which has trivial action of $\Gal(L/K)$ for any field $L$. 
+        </p>
+
+        <p> It remains to determine the semilinear Schur indices $m(\chi_1)$ and $m(\chi_2)$. </p>
+
+        <p>Now $m(\chi_1) = 1$, as the trivial representation of $C_2$ extends to the trivial semilinear representation $L$ of $C_4$.</p>
+        
+        <p>
+        For $m(\chi_2)$, as explained in the cyclic groups case of <a href="families.html">this</a> page, there are two cases for $m(\chi_2)$, depending on whether $-1$ is a norm from $L$ to $K$.
+
+          <details>
+            <summary>$-1 \in N_{L/K}(L^{\times})$</summary>
+
+              <p>If $-1$ is in the image of $N_{L/K} \colon L^{\times} \rightarrow K^{\times}$, then $\chi_2$ extends to a semilinear representation of $C_4$ over $L$, $m(\chi_2)=1$, and the semilinear character table of $C_4$ over $L$ is
+        
+              $$
+              \begin{array}{c|rr|ccc}
+               C_2 & 1 & y  & & & \\
+               \# & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+              \chi_1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+              \chi_2 & 1 & -1 & \orbit{1}{1}{(1) \text{ or } (4)}
+              \end{array}
+              $$
+              </p>
+
+              <p>Here $\fT(\chi_2) = (1)$ if and only if $L$ contains a square root of $-1$, and is (4) otherwise.</p>
+          </details>
+
+          <details>
+            <summary>$-1 \not\in N_{L/K}(L^{\times})$</summary>
+
+              <p>If $-1$ is not in the image of $N_{L/K} \colon L^{\times} \rightarrow K^{\times}$, then $\chi_2$ does not extend to a semilinear representation of $C_4$ over $L$, $m(\chi_2)=2$, and the semilinear character table of $C_4$ over $L$ is
+        
+              $$
+              \begin{array}{c|rr|ccc}
+              C_2 & 1 & y  & & & \\
+               \# & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+              \chi_1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+              \chi_2 & 1 & -1 & \orbit{1}{2}{(5)}
+              \end{array}
+              $$
+              </p>
+          </details>
+
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_4$</summary>
+      
+      <p>
+        If $H = C_4$, then $\sigma \colon C_4 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_4$ over $L$, which splits into two cases:
+        
+
+        <details>
+          <summary>$\bQ(\zeta_4) \subset L$</summary>
+
+          <p>If $L$ contains a square root of $-1$, $\zeta_4$, then the character table is
+
+          $$
+        \begin{array}{c|rrrr}
+        C_4 & 1 & x & x^2 & x^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & \zeta_4 & -1 & \zeta_4^{3} \\
+        \chi_4 & 1 & \zeta_4^{3} & -1 & \zeta_4
+        \end{array}
+        $$
+        </p>
+
+          </details>
+
+        <details>
+          <summary>$\bQ(\zeta_4) \not\subset L$</summary>
+
+          <p>If $L$ doesn't contain a square root of $-1$, then the character table is
+
+          $$
+        \begin{array}{c|rrrr}
+        C_4 & 1 & x & x^2 & x^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 2 & 0 & -2 & 0 
+        \end{array}
+        $$
+        </p>
+          </details>
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C4.pdf">
+        <img src="tables_small_groups/table_C4.jpg"
+          alt="Tree of the semilinear character tables of C4"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <details>
+    <summary>$C_2 \times C_2$</summary>
+
+    <p>
+    Write $C_2 \times C_2 = \langle x \rangle \times \langle y \rangle$. There are 5 options for $H$, namely $1, \langle x \rangle, \langle y \rangle, \langle xy \rangle$, and $C_2 \times C_2$.
+    </p>
+    <p>
+    All subgroups of order two are identified under some automorphism of $C_2 \times C_2$, so it suffices to describe the cases when $H = 1$, $H = \langle x \rangle$ and $H = C_2 \times C_2$.
+    </p>
+
+    <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_2 \times C_2 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_2 \times C_2$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = \langle x \rangle \cong C_2$</summary>
+      
+      <p>
+        The most interesting case is when $H = \langle x \rangle$. In this case, the exact sequence 
+        $$
+                1 \rightarrow \langle x \rangle \rightarrow C_2 \times C_2 \rightarrow  \Gal(L/K) \rightarrow 1
+        $$
+        is split on the left, and so we are in the case of split groups discussed on <a href="families.html">this</a> page. 
+        </p>  
+
+        <p>
+          Now the Galois orbits are just the standard $\Gal(L/K)$-orbits on $\Irr_L(\langle x \rangle)$, and the $m(\chi)$ are simply the classical Schur indices for the extension $L / K$. These are all trivial for $\langle x \rangle \cong C_2$, and thus the semilinear character table is
+          $$
+          \begin{array}{c|rr|ccc}
+            C_2 & 1 & x  & & & \\
+            \# & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+          \chi_1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+          \chi_2 & 1 & -1 & \orbit{1}{1}{(1)}
+          \end{array}
+          $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_2 \times C_2$</summary>
+      
+      <p>
+        If $H = C_2 \times C_2$, then $\sigma \colon C_2 \times C_2 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_2 \times C_2$ over $L$, which is
+
+          $$
+        \begin{array}{c|rrrr}
+        C_2 \times C_2 & 1 & x & y & xy \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 1 & 1 & -1 & -1 \\
+        \chi_3 & 1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & -1 & -1 & 1
+        \end{array}
+        $$
+
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C2xC2.pdf">
+        <img src="tables_small_groups/table_C2xC2.jpg"
+          alt="Tree of the semilinear character tables of C2xC2"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <details>
+    <summary>$C_5$</summary>
+
+  <p>
+    Write $C_5 = \langle x \rangle$. There are two options for $H$: either $H = 1$ or $H = C_5$.
+</p>
+  <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_5 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_5$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_5$</summary>
+      
+      <p>
+        If $H = C_5$, then $\sigma \colon C_5 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_5$ over $L$, which splits into three cases, depending on the three options for $L \cap \bQ(\zeta_5)$:
+        
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_5) = \bQ(\zeta_5)$</summary>
+
+          <p>If $L$ contains a primitive fifth root of $1$, $\zeta_5$, then the character table is
+
+          $$
+        \begin{array}{c|rrrrr}
+        C_5 & 1 & x & x^2 & x^3 & x^4 \\
+        \# & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 1 & \zeta_5 & \zeta_5^2 & \zeta_5^3 & \zeta_5^4 \\
+        \chi_3 & 1 & \zeta_5^2 & \zeta_5^4 & \zeta_5 & \zeta_5^3 \\
+        \chi_4 & 1 & \zeta_5^3 & \zeta_5 & \zeta_5^4 & \zeta_5^2 \\
+        \chi_5 & 1 & \zeta_5^4 & \zeta_5^3 & \zeta_5^2 & \zeta_5
+        \end{array}
+        $$
+        </p>
+
+          </details>
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_5) = \bQ(\sqrt{5})$</summary>
+
+          <p>If $L$ doesn't contain a primitive fifth root of $1$, but does contain $\sqrt{5}$, then the character table is
+
+          $$
+        \begin{array}{c|rrrrr}
+        C_5 & 1 & x & x^2 & x^3 & x^4 \\
+        \# & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 2 & \zeta_5 + \zeta_5^4 & \zeta_5^2 + \zeta_5^3 & \zeta_5^2 + \zeta_5^3 & \zeta_5 + \zeta_5^4 \\
+        \chi_3 & 2 & \zeta_5^2 + \zeta_5^3 & \zeta_5 + \zeta_5^4 & \zeta_5 + \zeta_5^4 & \zeta_5^2 + \zeta_5^3
+        \end{array}
+        $$
+        Here
+        $$
+        \zeta_5 + \zeta_5^4 = \frac{-1 + \sqrt{5}}{2} \: \: \text{ and } \: \: \zeta_5^2 + \zeta_5^3 = \frac{-1 - \sqrt{5}}{2}.
+        $$
+      </p>
+          </details>
+
+          <details>
+          <summary>$L \cap \bQ(\zeta_5) = \bQ$</summary>
+
+          <p>If $L$ doesn't contain $\sqrt{5}$ then the character table is
+
+          $$
+        \begin{array}{c|rrrrr}
+        C_5 & 1 & x & x^2 & x^3 & x^4 \\
+        \# & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 4 & -1 & -1 & -1 & -1
+        \end{array}
+        $$
+      </p>
+          </details>
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C5.pdf">
+        <img src="tables_small_groups/table_C5.jpg"
+          alt="Tree of the semilinear character tables of C5"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+<details>
+    <summary>$C_6$</summary>
+
+  <p>
+    Write $C_6 = \langle x \rangle$. There are four options for $H$: $H = 1$, $H = C_2$, $H = C_3$ or $H = C_6$.
+</p>
+  <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_6 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_6$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = \langle x^3 \rangle \cong C_2$</summary>
+      
+      <p>
+        The first of the more interesting cases is when $H = \langle y \rangle \cong C_2$ where $y \coloneqq x^3$, so $L / K$ has degree three.
+       </p>
+
+        <p>
+        The character table of $H$ over $L$ is
+        $$
+        \begin{array}{c|rr}
+        C_2 & 1 & y\\
+        \# & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 \\
+        \chi_{2} & 1 & -1
+        \end{array}
+        $$
+        which has trivial action of $\Gal(L/K)$ for any field $L$. 
+        </p>
+
+        <p> It remains to determine the semilinear Schur indices $m(\chi_1)$ and $m(\chi_2)$. </p>
+
+        <p>Now $m(\chi_1) = 1$, as the trivial representation of $C_2$ extends to the trivial semilinear representation $L$ of $C_6$.</p>
+        
+        <p>
+        For $m(\chi_2)$, as explained in the cyclic groups case of <a href="families.html">this</a> page, $m(\chi_2) = 1$ if and only if $-1$ is a norm from $L$ to $K$. This is always the case, as $L / K$ has degree three, so
+        $$
+        -1 = (-1)^3 = N_{L/K}(-1).
+        $$
+        </p>
+
+        <p>In particular, the semilinear character table of $C_6$ over $L$ is
+        
+              $$
+              \begin{array}{c|rr|cc}
+               C_2 & 1 & y  & & \\
+               \# & 1 & 1 & & m(\chi) \\ \hline
+              \chi_1 & 1 & 1 & \orbitone{1}{1}\\
+              \chi_2 & 1 & -1 & \orbitone{1}{1}
+              \end{array}
+              $$
+        </p>
+
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = \langle x^2 \rangle \cong C_3$</summary>
+      
+      <p>
+        The second of the more interesting cases is when $H = \langle y \rangle \cong C_3$ where $y \coloneqq x^2$, so $L / K$ has degree two.
+       </p>
+
+       <p>
+        This can be dealt with similarly as to when $H \cong C_2$, but we use a different method here for variation.
+       </p>
+
+       <p>
+        We note that the exact sequence 
+        $$
+                1 \rightarrow C_3 \rightarrow C_6 \rightarrow  \Gal(L/K) \rightarrow 1
+        $$
+        is split on the left, and so we are in the case of split groups discussed on <a href="families.html">this</a> page. 
+        </p>  
+
+        <p>
+          Now the Galois orbits are just the standard $\Gal(L/K)$-orbits on $\Irr_L(C_3)$, and the $m(\chi)$ are simply the classical Schur indices for the extension $L / K$ (which are all trivial for abelian groups). There are thus three options for the semilinear character table of $C_6$ over $L$:
+          
+        <details>
+          <summary>$\bQ(\zeta_3) \subset K$</summary>
+          <p> The character table of $C_3$ over $L$ is
+          $$
+        \begin{array}{c|rrr|ccc}
+        C_3 & 1 & y & y^2 & &\\
+        \# & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & \zeta_3 & \zeta_3^2 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & \zeta_3^2 & \zeta_3 & \orbit{1}{1}{(1)} \\
+        \end{array}
+        $$
+        </p>
+          </details>
+
+        <details>
+          <summary>$\bQ(\zeta_3) \subset L$ and $\bQ(\zeta_3) \not\subset K$</summary>
+
+          $$
+        \begin{array}{c|rrr|ccc}
+        C_3 & 1 & y & y^2 & &\\
+        \# & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & \zeta_3 & \zeta_3^2 & \orbit{2}{1}{(10)} \\
+        \chi_3 & 1 & \zeta_3^2 & \zeta_3 & 
+        \end{array}
+        $$
+          </details>
+
+          <details>
+          <summary>$\bQ(\zeta_3) \not\subset L$</summary>
+
+          $$
+        \begin{array}{c|rrr|ccc}
+        C_3 & 1 & y & y^2 & &\\
+        \# & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 2 & -1 & -1 & \orbit{1}{1}{(1)}
+        \end{array}
+        $$
+          </details>
+      </p>      
+        
+  </details>
+
+  <details>
+      <summary>$H = C_6$</summary>
+      
+      <p>
+        If $H = C_6$, then $\sigma \colon C_6 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_6$ over $L$, which splits into two cases:
+        
+
+        <details>
+          <summary>$\bQ(\zeta_3) \subset L$</summary>
+
+          <p>If $L$ contains a primitive third root of $1$, $\zeta_3$, then the character table is
+
+          $$
+        \begin{array}{c|rrrrrr}
+        C_6 & 1 & x & x^2 & x^3 & x^4 & x^5 \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & -\zeta_3 & \zeta_3^2 & -1 & \zeta_3 & -\zeta_3^2 \\
+        \chi_3 & 1 & \zeta_3^2 & \zeta_3 & 1 & \zeta_3^2 & \zeta_3 \\
+        \chi_4 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_5 & 1 & \zeta_3 & \zeta_3^2 & 1 & \zeta_3 & \zeta_3^2 \\
+        \chi_6 & 1 & -\zeta_3^2 & \zeta_3 & -1 & \zeta_3^2 & -\zeta_3 \\
+        \end{array}
+        $$
+        </p>
+
+          </details>
+
+        <details>
+          <summary>$\bQ(\zeta_3) \not\subset L$</summary>
+
+          <p>If $L$ doesn't contain a primitive third root of $1$, then the character table is
+
+            $$
+        \begin{array}{c|rrrrrr}
+        C_6 & 1 & x & x^2 & x^3 & x^4 & x^5 \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 2 & -1 & -1 & 2 & -1 & -1 \\
+        \chi_4 & 2 & 1 & -1 & -2 & -1 & 1
+        \end{array}
+        $$
+        </p>
+          </details>
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C6.pdf">
+        <img src="tables_small_groups/table_C6.jpg"
+          alt="Tree of the semilinear character tables of C6"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+  </details>
+
+  <details>
+    <summary>$S_3$, the symmetric group of order 6</summary>
+
+    <p>
+      There are three options for $H$, namely $H = 1$, $H = A_3 \cong C_3$ or $H = S_3$.
+    </p>
+
+      <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon S_3 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $S_3$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = A_3$</summary>
+      
+      <p>
+        This is covered in detail in Section 13 of <a href="https://arxiv.org/abs/2511.04296"> <em>Character Theory for Semilinear Representations</em></a>.
+      </p>
+
+      <p>
+        The possible options are:
+
+        <details>
+          <summary>$\bQ(\zeta_3) \subset K$</summary>
+          $$
+        \begin{array}{c|rrr|ccc}
+        C_3 & 1 & y & y^2 & &\\
+        \# & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & \zeta_3 & \zeta_3^2 & \orbit{2}{1}{(2)} \\
+        \chi_3 & 1 & \zeta_3^2 & \zeta_3 & \\
+        \end{array}
+        $$
+          </details>
+
+        <details>
+          <summary>$\bQ(\zeta_3) \subset L$ and $\bQ(\zeta_3) \not\subset K$</summary>
+
+          $$
+        \begin{array}{c|rrr|ccc}
+        C_3 & 1 & y & y^2 & &\\
+        \# & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & \zeta_3 & \zeta_3^2 & \orbit{1}{1}{(12)} \\
+        \chi_3 & 1 & \zeta_3^2 & \zeta_3 &  \orbit{1}{1}{(12)}
+        \end{array}
+        $$
+          </details>
+
+          <details>
+          <summary>$\bQ(\zeta_3) \not\subset L$</summary>
+
+          $$
+        \begin{array}{c|rrr|ccc}
+        C_3 & 1 & y & y^2 & &\\
+        \# & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 2 & -1 & -1 & \orbit{1}{1}{(3)}
+        \end{array}
+        $$
+          </details>
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = S_3$</summary>
+      
+      <p>
+       If $H = S_3$, then $\sigma \colon S_3 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $S_3$ over $L$:
+            $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_S3.pdf">
+        <img src="tables_small_groups/table_S3.jpg"
+          alt="Tree of the semilinear character tables of S3"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <details>
+    <summary>$C_7$</summary>
+
+  <p>
+    Write $C_7 = \langle x \rangle$. There are two options for $H$: either $H = 1$ or $H = C_7$.
+</p>
+  <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_7 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_7$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_7$</summary>
+      
+      <p>
+        If $H = C_7$, then $\sigma \colon C_7 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_7$ over $L$, which splits into four cases depending on $L \cap \bQ(\zeta_7)$:
+        
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_7) = \bQ(\zeta_7)$</summary>
+
+          <p>If $L$ contains a primitive seventh root of $1$, $\zeta_7$, then the character table is
+
+          $$
+        \begin{array}{c|rrrrrrr}
+        C_7 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & \zeta_7 & \zeta_7^2 & \zeta_7^3 & \zeta_7^4 & \zeta_7^5 & \zeta_7^6 \\
+        \chi_3 & 1 & \zeta_7^2 & \zeta_7^4 & \zeta_7^6 & \zeta_7 & \zeta_7^3 & \zeta_7^5 \\
+        \chi_4 & 1 & \zeta_7^3 & \zeta_7^6 & \zeta_7^2 & \zeta_7^5 & \zeta_7 & \zeta_7^4 \\
+        \chi_5 & 1 & \zeta_7^4 & \zeta_7 & \zeta_7^5 & \zeta_7^2 & \zeta_7^6 & \zeta_7^3 \\
+        \chi_6 & 1 & \zeta_7^5 & \zeta_7^3 & \zeta_7 & \zeta_7^6 & \zeta_7^4 & \zeta_7^2 \\
+        \chi_7 & 1 & \zeta_7^6 & \zeta_7^5 & \zeta_7^4 & \zeta_7^3 & \zeta_7^2 & \zeta_7
+        \end{array}
+        $$
+        </p>
+
+          </details>
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_7) = \bQ(\zeta_7 + \zeta_7^{-1})$</summary>
+
+          <p>If $L \cap \bQ(\zeta_7) = \bQ(\zeta_7 + \zeta_7^{-1})$, then the character table is
+
+          $$
+        \begin{array}{c|rrrrrrr}
+        C_7 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 2 & \zeta_7 + \zeta_7^6 & \zeta_7^2 + \zeta_7^5 & \zeta_7^3 + \zeta_7^4 & \zeta_7^3 + \zeta_7^4 & \zeta_7^2 + \zeta_7^5 & \zeta_7 + \zeta_7^6 \\
+        \chi_3 & 2 & \zeta_7^2 + \zeta_7^5 & \zeta_7^3 + \zeta_7^4 & \zeta_7 + \zeta_7^6 & \zeta_7 + \zeta_7^6 & \zeta_7^3 + \zeta_7^4 & \zeta_7^2 + \zeta_7^5 \\
+        \chi_4 & 2 & \zeta_7^3 + \zeta_7^4 & \zeta_7 + \zeta_7^6 & \zeta_7^2 + \zeta_7^5 & \zeta_7^2 + \zeta_7^5 & \zeta_7 + \zeta_7^6 & \zeta_7^3 + \zeta_7^4
+        \end{array}
+        $$
+        </p>
+
+          </details>
+
+          <details>
+          <summary>$L \cap \bQ(\zeta_7) = \bQ(\sqrt{-7})$</summary>
+
+          <p>If $L \cap \bQ(\zeta_7) = \bQ(\sqrt{-7})$, then the character table is
+
+          $$
+        \begin{array}{c|rrrrrrr}
+        C_7 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 3 & \eta & \eta & \overline{\eta} & \eta & \overline{\eta} & \overline{\eta} \\
+        \chi_3 & 3 & \overline{\eta} & \overline{\eta} & \eta & \overline{\eta} & \eta & \eta
+        \end{array}
+        $$
+        where
+        $$
+        \eta \coloneqq \zeta_7 + \zeta_7^2 + \zeta_7^4 = \frac{-1 + \sqrt{-7}}{2} \: \: \text{ so } \: \: \overline{\eta} = \zeta_7^3 + \zeta_7^5 + \zeta_7^6 = \frac{-1 - \sqrt{-7}}{2}.
+        $$
+        </p>
+
+          </details>
+
+          <details>
+          <summary>$L \cap \bQ(\zeta_7) = \bQ$</summary>
+
+          <p>If $L \cap \bQ(\zeta_7) = \bQ$, then the character table is
+
+          $$
+        \begin{array}{c|rrrrrrr}
+        C_7 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 6 & -1 & -1 & -1 & -1 & -1 & -1
+        \end{array}
+        $$
+        </p>
+
+          </details>
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C7.pdf">
+        <img src="tables_small_groups/table_C7.jpg"
+          alt="Tree of the semilinear character tables of C7"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <details>
+    <summary>$C_8$</summary>
+
+    <p>Writing $C_8 = \langle x \rangle$, there are four possibilities for $H$.</p>
+
+  <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_8 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_8$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_2$</summary>
+
+      <p>
+        If $H = C_2 = \langle y \rangle$ where $y \coloneqq x^4$, then $L / K$ has degree four.
+       </p>
+
+        <p>
+        The character table of $H$ over $L$ is
+        $$
+        \begin{array}{c|rr}
+        C_2 & 1 & y\\
+        \# & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 \\
+        \chi_{2} & 1 & -1
+        \end{array}
+        $$
+        which has trivial action of $\Gal(L/K)$ for any field $L$. 
+        </p>
+
+        <p> It remains to determine the semilinear Schur indices $m(\chi_1)$ and $m(\chi_2)$. </p>
+
+        <p>Now $m(\chi_1) = 1$, as the trivial representation of $C_2$ extends to the trivial semilinear representation $L$ of $C_8$.</p>
+        
+        <p>
+        For $m(\chi_2)$, as explained in the cyclic groups case of <a href="families.html">this</a> page, $m(\chi_2)$ is the index of the cyclic algebra $(L/K, \sigma(x), -1)$.</p>
+        
+        <p>There are thus three options for the semilinear character table of $C_8$ over $L$:</p>
+
+          <details>
+            <summary>$\ind (L/K, \sigma(x), -1) = 1$</summary>
+              $$
+              \begin{array}{c|rr|cc}
+               C_2 & 1 & y  & & \\
+               \# & 1 & 1 & & m(\chi) \\ \hline
+              \chi_1 & 1 & 1 & \orbitone{1}{1}\\
+              \chi_2 & 1 & -1 & \orbitone{1}{1}
+              \end{array}
+              $$
+          </details>
+
+          <details>
+            <summary>$\ind (L/K, \sigma(x), -1) = 2$</summary>
+              $$
+              \begin{array}{c|rr|cc}
+               C_2 & 1 & y  & & \\
+               \# & 1 & 1 & & m(\chi) \\ \hline
+              \chi_1 & 1 & 1 & \orbitone{1}{1}\\
+              \chi_2 & 1 & -1 & \orbitone{1}{2}
+              \end{array}
+              $$
+          </details>
+
+          <details>
+            <summary>$\ind (L/K, \sigma(x), -1) = 4$</summary>
+              $$
+              \begin{array}{c|rr|cc}
+               C_2 & 1 & y  & & \\
+               \# & 1 & 1 & & m(\chi) \\ \hline
+              \chi_1 & 1 & 1 & \orbitone{1}{1}\\
+              \chi_2 & 1 & -1 & \orbitone{1}{4}
+              \end{array}
+              $$
+          </details>
+
+          <p>
+          We note that if $L$ is a local or global field, such as a number field, then $\ind (L/K, \sigma(x), -1)$ is simply the order of $-1$ in the group $K^{\times} / N_{L/K}(L^{\times})$. For example, $\ind (L/K, \sigma(x), -1) = 4$ cannot occur.
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_4$</summary>
+
+      <p>
+        If $H = C_4 = \langle y \rangle$ where $y \coloneqq x^2$, then $L / K$ has degree two.
+      </p>
+
+      <p>
+        Let $i$ denote a square root of $-1$.
+      </p>
+
+      <p>There are three options for the character table of $C_4$ over $L$ and its action of $\Gal(L/K)$:</p>
+
+      <details>
+          <summary>$\bQ(i) \subset K$</summary>
+          <p>In this case the character table is
+        $$
+        \begin{array}{c|rrrr}
+        C_4 & 1 & y & y^2 & y^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & i & -1 & -i \\
+        \chi_4 & 1 & -i & -1 & i
+        \end{array}
+        $$    
+        with trivial action of $\Gal(L/K)$.
+        </p>
+        
+        <p>
+        As explained in the cyclic groups case of <a href="families.html">this</a> page, for each $\chi \in \{\chi_1, ... , \chi_4\}$, there are two cases for $m(\chi)$, depending on whether $\chi(y)$ is a norm from $L$ to $K$.
+        </p>
+
+        <p>
+          Because $i \in K$ and $[L:K] = 2$, we have that $-1$ is always such a norm, so there are two cases:
+
+          <details>
+              <summary>$i \in N_{L/K}(L^{\times})$</summary>
+          
+              $$
+        \begin{array}{c|rrrr|ccc}
+        C_4 & 1 & y & y^2 & y^3  & & &  \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)}\\
+        \chi_3 & 1 & i & -1 & -i & \orbit{1}{1}{(1) \text{ or } (4) \text{ or } (8)}\\
+        \chi_4 & 1 & -i & -1 & i & \orbit{1}{1}{(1) \text{ or } (4) \text{ or } (8)}
+        \end{array}
+        $$
+
+        <p>The type of $\chi_3$ and $\chi_4$ is 
+          <ul>
+            <li>
+                $(1)$ if $\bQ(\zeta_8) \subset K$,
+            </li>
+            <li>
+                $(4)$ if $\bQ(\zeta_8) \subset L$ but $\bQ(\zeta_8) \not\subset K$, and
+            </li>
+            <li>
+               $(8)$ if $\bQ(\zeta_8) \not\subset L$.
+            </li>
+          </ul>
+          </p>
+          </details>
+
+        <details>
+          <summary>$i \not\in N_{L/K}(L^{\times})$</summary>
+          
+              $$
+        \begin{array}{c|rrrr|ccc}
+        C_4 & 1 & y & y^2 & y^3  & & &  \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)}\\
+        \chi_3 & 1 & i & -1 & -i & \orbit{1}{2}{(9)}\\
+        \chi_4 & 1 & -i & -1 & i & \orbit{1}{2}{(9)}
+        \end{array}
+        $$  
+          </details>
+
+        </p>
+      </details>
+
+      <details>
+          <summary>$\bQ(i) \subset L$ and $\bQ(i) \not\subset K$</summary>
+          <p>In this case the character table is
+        $$
+        \begin{array}{c|rrrr}
+        C_4 & 1 & y & y^2 & y^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & i & -1 & -i \\
+        \chi_4 & 1 & -i & -1 & i
+        \end{array}
+        $$    
+        with action of $\Gal(L/K)$ that fixes $\chi_1$ and $\chi_2$ and swaps $\chi_3$ and $\chi_4$.
+        </p>
+
+        <p>$m(\chi_1) = 1$, as $\chi_1$ extends to the trivial semilinear representation of $C_8$ over $L$.</p>
+
+        <p>As $\chi_3$ and $\chi_4$ have trivial stabilisers, $m(\chi_3) = 1$ and $m(\chi_4) = 1$.</p>
+
+        <p>
+        As explained in the cyclic groups case of <a href="families.html">this</a> page, there are two cases for $m(\chi_2)$, depending on whether $-1$ is a norm from $L$ to $K$:
+
+        <details>
+              <summary>$-1 \in N_{L/K}(L^{\times})$</summary>
+          
+              $$
+        \begin{array}{c|rrrr|ccc}
+        C_4 & 1 & y & y^2 & y^3  & & &  \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(4)}\\
+        \chi_3 & 1 & i & -1 & -i & \orbit{2}{1}{(10)}\\
+        \chi_4 & 1 & -i & -1 & i &
+        \end{array}
+        $$  
+          </details>
+
+        <details>
+          <summary>$-1 \not\in N_{L/K}(L^{\times})$</summary>
+          
+              $$
+        \begin{array}{c|rrrr|ccc}
+        C_4 & 1 & y & y^2 & y^3  & & &  \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{2}{(5)}\\
+        \chi_3 & 1 & i & -1 & -i & \orbit{2}{1}{(10)}\\
+        \chi_4 & 1 & -i & -1 & i &
+        \end{array}
+        $$  
+          </details>
+        </p>
+      </details>
+
+      <details>
+          <summary>$\bQ(i) \not\subset L$</summary>
+          <p>In this case the character table is
+        $$
+        \begin{array}{c|rrrr}
+        C_4 & 1 & y & y^2 & y^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 2 & 0 & -2 & 0
+        \end{array}
+        $$    
+        with trivial action of $\Gal(L/K)$.
+        </p>
+
+        <p>As always, $m(\chi_1) = 1$, and all four possibilities for $m(\chi_2), m(\chi_3) \in \{1,2\}$ occur.</p>
+
+        <p>The exact case that occurs is determined by the following norm conditions, as explained in the cyclic groups section of <a href="families.html">this</a> page.</p>
+
+        <details>
+          <summary>$-1 \in N_{L/K}(L^{\times})$ and $i \in N_{L(i)/K(i)}(L(i)^{\times})$</summary>
+          $$
+        \begin{array}{c|rrrr|ccc}
+        C_4 & 1 & y & y^2 & y^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(8)}\\
+        \chi_3 & 2 & 0 & -2 & 0 & \orbit{1}{1}{(1) \text{ or } (4) \text{ or } (8)}
+        \end{array}
+        $$  
+
+        <p>As $\bQ(i) \not\subset L$, $L \cap \bQ(\zeta_8)$ is one of $\bQ$, $\bQ(\sqrt{2})$ or $\bQ(i \sqrt{2})$. The type of $\chi_3$ is 
+          <ul>
+            <li>
+                $(1)$ if $\bQ(\zeta_8) \cap L > \bQ$ and $\bQ(\zeta_8) \cap L = \bQ(\zeta_8) \cap K$,
+            </li>
+            <li>
+                $(4)$ if $\bQ(\zeta_8) \cap L > \bQ$ and $\bQ(\zeta_8) \cap L > \bQ(\zeta_8) \cap K$, and
+            </li>
+            <li>
+               $(8)$ if $\bQ(\zeta_8) \cap L = \bQ$.
+            </li>
+          </ul>
+          </p>
+        </details>
+
+        <details>
+          <summary>$-1 \in N_{L/K}(L^{\times})$ and $i \not\in N_{L(i)/K(i)}(L(i)^{\times})$</summary>
+          $$
+        \begin{array}{c|rrrr|ccc}
+        C_4 & 1 & y & y^2 & y^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(8)}\\
+        \chi_3 & 2 & 0 & -2 & 0 & \orbit{1}{2}{(9)}
+        \end{array}
+        $$  
+
+        <p>
+  We note that in this case $L \cap \bQ(\zeta_8) = \bQ$. Indeed, otherwise $\zeta_8 \in L(i)$, and
+  $N_{L(i)/K(i)}(\zeta_8) = \pm i$ because the non-trivial automorphism of $L(i)/K(i)$
+  fixes $i = \zeta_8^2$. As $(-i)^3 = i$, either $\zeta_8$ or $\zeta_8^3$ has norm $i$,
+  a contradiction. The forces the type of $\chi_3$ to be $(9)$.
+</p>
+        <!-- <p>As $\bQ(i) \not\subset L$, $L \cap \bQ(\zeta_8)$ is one of $\bQ$, $\bQ(\sqrt{2})$ or $\bQ(i \sqrt{2})$. The type of $\chi_3$ is 
+          <ul>
+            <li>
+                $(1)$ if $\bQ(\zeta_8) \cap L > \bQ$ and $\bQ(\zeta_8) \cap L = \bQ(\zeta_8) \cap K$,
+            </li>
+            <li>
+                $(5)$ if $\bQ(\zeta_8) \cap L > \bQ$ and $\bQ(\zeta_8) \cap L > \bQ(\zeta_8) \cap K$, and
+            </li>
+            <li>
+               $(9)$ if $\bQ(\zeta_8) \cap L = \bQ$.
+            </li>
+          </ul>
+          </p> -->
+        </details>
+
+        <details>
+          <summary>$-1 \not\in N_{L/K}(L^{\times})$ and $i \in N_{L(i)/K(i)}(L(i)^{\times})$</summary>
+          $$
+        \begin{array}{c|rrrr|ccc}
+        C_4 & 1 & y & y^2 & y^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{2}{(9)}\\
+        \chi_3 & 2 & 0 & -2 & 0 & \orbit{1}{1}{(1) \text{ or } (4) \text{ or } (8)}
+        \end{array}
+        $$  
+        <p>As $\bQ(i) \not\subset L$, $L \cap \bQ(\zeta_8)$ is one of $\bQ$, $\bQ(\sqrt{2})$ or $\bQ(i \sqrt{2})$. The type of $\chi_3$ is 
+          <ul>
+            <li>
+                $(1)$ if $\bQ(\zeta_8) \cap L > \bQ$ and $\bQ(\zeta_8) \cap L = \bQ(\zeta_8) \cap K$,
+            </li>
+            <li>
+                $(4)$ if $\bQ(\zeta_8) \cap L > \bQ$ and $\bQ(\zeta_8) \cap L > \bQ(\zeta_8) \cap K$, and
+            </li>
+            <li>
+               $(8)$ if $\bQ(\zeta_8) \cap L = \bQ$.
+            </li>
+          </ul>
+          </p>
+        </details>
+
+        <details>
+          <summary>$-1 \not\in N_{L/K}(L^{\times})$ and $i \not\in N_{L(i)/K(i)}(L(i)^{\times})$</summary>
+          $$
+        \begin{array}{c|rrrr|ccc}
+        C_4 & 1 & y & y^2 & y^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{2}{(9)}\\
+        \chi_3 & 2 & 0 & -2 & 0 & \orbit{1}{2}{(9)}
+        \end{array}
+        $$  
+         <p>
+  We note that in this case $L \cap \bQ(\zeta_8) = \bQ$. Indeed, otherwise $\zeta_8 \in L(i)$, and
+  $N_{L(i)/K(i)}(\zeta_8) = \pm i$ because the non-trivial automorphism of $L(i)/K(i)$
+  fixes $i = \zeta_8^2$. As $(-i)^3 = i$, either $\zeta_8$ or $\zeta_8^3$ has norm $i$,
+  a contradiction. The forces the type of $\chi_3$ to be $(9)$.
+</p>
+        <!-- <p>As $\bQ(i) \not\subset L$, $L \cap \bQ(\zeta_8)$ is one of $\bQ$, $\bQ(\sqrt{2})$ or $\bQ(i \sqrt{2})$. The type of $\chi_3$ is 
+          <ul>
+            <li>
+                $(1)$ if $\bQ(\zeta_8) \cap L > \bQ$ and $\bQ(\zeta_8) \cap L = \bQ(\zeta_8) \cap K$,
+            </li>
+            <li>
+                $(5)$ if $\bQ(\zeta_8) \cap L > \bQ$ and $\bQ(\zeta_8) \cap L > \bQ(\zeta_8) \cap K$, and
+            </li>
+            <li>
+               $(9)$ if $\bQ(\zeta_8) \cap L = \bQ$.
+            </li>
+          </ul>
+          </p> -->
+        </details>
+
+        <p>
+          Examples of degree two $L / \bQ$ that realise all four cases are listed in the following table.
+$$
+\def\arraystretch{1.4}
+\begin{array}{c|c|c}
+ & i \in N_{L(i)/K(i)}\bigl(L(i)^{\times}\bigr) & i \notin N_{L(i)/K(i)}\bigl(L(i)^{\times}\bigr) \\ \hline
+-1 \in N_{L/K}(L^{\times}) & \mathbb{Q}(\sqrt{2}) & \mathbb{Q}(\sqrt{5}) \\ \hline
+-1 \notin N_{L/K}(L^{\times}) & \mathbb{Q}(\sqrt{3}) & \mathbb{Q}(\sqrt{-5})
+\end{array}
+$$
+        </p>
+      </details>
+  </details>
+
+  <details>
+      <summary>$H = C_8$</summary>
+      
+      <p>
+        If $H = C_8$, then $\sigma \colon C_8 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_8$ over $L$, for which there are five possible cases, depending on $L \cap \bQ(\zeta_8)$, where $\zeta_8$ denotes a primitive eighth root of $1$. Let $i \coloneqq \zeta_8^2$.
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_8) = \bQ(\zeta_8)$</summary>
+
+          $$
+        \begin{array}{c|rrrrrrrr}
+         C_8 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 & x^7 & \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & \zeta_8 & i & \zeta_8^3 & -1 & \zeta_8^5 & -i & \zeta_8^7 \\
+        \chi_3 & 1 & i & -1 & -i & 1 & i & -1 & -i \\
+        \chi_4 & 1 & \zeta_8^3 & -i & \zeta_8 & -1 & \zeta_8^7 & i & \zeta_8^5 \\
+        \chi_5 & 1 & -1 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_6 & 1 & \zeta_8^5 & i & \zeta_8^7 & -1 & \zeta_8 & -i & \zeta_8^3 \\
+        \chi_7 & 1 & -i & -1 & i & 1 & -i & -1 & i \\
+        \chi_8 & 1 & \zeta_8^7 & -i & \zeta_8^5 & -1 & \zeta_8^3 & i & \zeta_8 \\
+        \end{array}
+        $$
+        </details>
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_8) = \bQ(i)$</summary>
+
+          $$
+        \begin{array}{c|rrrrrrrr}
+         C_8 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 & x^7 & \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & -1 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & i & -1 & -i & 1 & i & -1 & -i \\
+        \chi_4 & 1 & -i & -1 & i & 1 & -i & -1 & i \\
+        \chi_5 & 2 & 0 & 2i & 0 & -2 & 0 & -2i & 0 \\
+        \chi_6 & 2 & 0 & -2i & 0 & -2 & 0 & 2i & 0
+        \end{array}
+        $$
+        </details>
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_8) = \bQ(\sqrt{2})$</summary>
+
+          $$
+        \begin{array}{c|rrrrrrrr}
+         C_8 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 & x^7 & \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & -1 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 2 & 0 & -2 & 0 & 2 & 0 & -2 & 0 \\
+        \chi_4 & 2 & \sqrt{2} & 0 & -\sqrt{2} & -2 & -\sqrt{2} & 0 & \sqrt{2} \\
+        \chi_5 & 2 &-\sqrt{2} & 0 & \sqrt{2} & -2 & \sqrt{2} & 0 & -\sqrt{2}
+        \end{array}
+        $$
+        </details>
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_8) = \bQ(i \sqrt{2})$</summary>
+
+          $$
+        \begin{array}{c|rrrrrrrr}
+         C_8 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 & x^7 & \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & -1 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 2 & 0 & -2 & 0 & 2 & 0 & -2 & 0 \\
+        \chi_4 & 2 & i \sqrt{2} & 0 & i \sqrt{2} & -2 & -i \sqrt{2} & 0 & -i \sqrt{2} \\
+        \chi_5 & 2 & - i \sqrt{2} & 0 & -i \sqrt{2} & -2 & i \sqrt{2} & 0 & i \sqrt{2}
+        \end{array}
+        $$
+        </details>
+
+        <details>
+          <summary>$L \cap \bQ(\zeta_8) = \bQ$</summary>
+
+          $$
+        \begin{array}{c|rrrrrrrr}
+         C_8 & 1 & x & x^2 & x^3 & x^4 & x^5 & x^6 & x^7 & \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & -1 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 2 & 0 & -2 & 0 & 2 & 0 & -2 & 0 \\
+        \chi_4 & 4 & 0 & 0 & 0 & -4 & 0 & 0 & 0
+        \end{array}
+        $$
+        </details>
+
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C8.pdf">
+        <img src="tables_small_groups/table_C8.jpg"
+          alt="Tree of the semilinear character tables of C8"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+
+  </details>
+
+  <details>
+    <summary>$C_4 \times C_2$</summary>
+
+    <p>
+      Write $C_4 \times C_2 = \langle x \rangle \times \langle y \rangle$.
+      </p>
+
+    <p>
+      There are 8 options for $H$, forming $6$ orbits under the action of $\Aut(C_4 \times C_2)$.
+      </p>
+
+    <p>
+      The subgroups identified are $\langle y \rangle$ with $\langle x^2 y \rangle$ and $\langle x \rangle$ with $\langle xy \rangle$. 
+      </p>
+
+    <p>
+      Representatives are listed below.
+    </p>
+
+    <p>
+      All but $\langle x^2 \rangle$ and $\langle x^2, y \rangle$ have direct complements, hence we are in the split case of <a href="families.html">this</a> page and the semilinear character table is immediately computed using classical Schur indices.
+    </p>
+
+  <details>
+<summary>$H = 1$</summary>
+      
+      <p>
+        Here $\sigma \colon C_4 \times C_2 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_4 \times C_2$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+    </details>
+
+        <details>
+    <summary>$H = \langle x^2 \rangle \cong C_2$</summary>
+
+    <p>
+      The character table of $H$ over $L$ is 
+      $$
+        \begin{array}{c|rr}
+        H & 1 & x^2 \\
+        \# & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1  \\
+        \chi_2 & 1 & -1
+        \end{array}
+      $$
+      which has trivial action of $\Gal(L/K)$. 
+    </p>
+
+    <p>$m(\chi_1) = 1$, as $\chi_1$ is the restriction of the trivial representation $L$ of $C_4 \times C_2$.</p>
+
+    <p>For $\chi_2$, $m(\chi_2) \mid [L:K] = 4$, and so $m(\chi_2) \in \{1,2,4\}$.</p>
+
+    <p>To compute $m(\chi_2)$, we use the fact that for $m \geq 1$, $m(\chi_2) \mid m$ if and only if $m \chi_2$ extends to a semilinear representation of $C_4 \times C_2$ over $L$.</p>
+
+    <p>
+      Such an extension is the same as giving matrices $A, B \in GL_m(L)$ with
+      $$
+        A \sigma_x(A) = -I_m, \qquad B \sigma_y(B) = I_m, \qquad A \sigma_x(B) = B \sigma_y(A)
+      $$
+      where $A$ and $B$ correspond to the action of $x$ and $y$ respectively.
+    </p>
+
+    <p>
+      Such an extension always exists when $m = 2$, for we can take 
+      $$
+        A \coloneqq \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix} \qquad \text{ and } \qquad B \coloneqq I_2.
+      $$
+    </p>
+
+    <p>
+      Therefore, $m(\chi_2) = 1$ or $m(\chi_2) = 2$.
+    </p>
+
+    <p>
+      Furthermore, $m(\chi_2) = 1$ if and only if such an extension exists with $m = 1$.
+    </p>
+
+    <p>Let $L_x$ denote the fixed field under $\sigma_x$ and $L_y$ the fixed field under $\sigma_y$.</p>
+
+    <p>If $-1 \in N_{L_y / K}(L_y^{\times})$, so there is some $a \in L_y$ with $a \sigma_x(a) = -1$, then
+      $$
+        A \coloneqq (a) \qquad \text{ and } \qquad B \coloneqq (1)
+      $$
+      defines such an extension and thus $m(\chi_2) = 1$.
+    </p>
+
+    <p>
+      Conversely, if $m(\chi_2) = 1$, so such an extension exists, there are $a, b \in L$ with
+      $$
+        a \sigma_x(a) = -1, \: b \sigma_y(b) = 1, \: a\sigma_x(b) = b \sigma_y(a).
+      $$
+    </p>
+
+    <p>
+      From Hilbert 90 for the extension $L / L_y$, we can find $\mu \in L$ with $b = \sigma_y(\mu) / \mu$.
+    </p>
+
+    <p>
+      Replacing $(a,b)$ with
+      $$
+      (\mu a \sigma_x(\mu)^{-1}, \mu b \sigma_y(\mu)^{-1}) = (\mu a \sigma_x(\mu)^{-1}, 1)
+      $$
+      this new pair satisfies the same relations as $a$ and $b$, so we may assume that $b = 1$. 
+    </p>
+
+    <p>
+      In this case, $a \sigma_x(a) = -1$ and $a = \sigma_y(a)$, hence $a \in L_y$ and $-1 \in N_{L_y / K}(L_y^{\times})$.
+    </p>
+
+    <p>
+      Therefore the following two cases determine the semilinear character table.
+    </p>
+
+    <details>
+    <summary>$-1 \in N_{L_y / K}(L_y^{\times})$</summary>
+       $$
+        \begin{array}{c|rr|cc}
+        H & 1 & x^2 & & \\
+        \# & 1 & 1 & & m(\chi) \\ \hline
+        \chi_1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_2 & 1 & -1 & \orbitone{1}{1} \\
+        \end{array}
+      $$
+    </details>
+
+    <details>
+    <summary>$-1 \not\in N_{L_y / K}(L_y^{\times})$</summary>
+       $$
+        \begin{array}{c|rr|cc}
+        H & 1 & x^2 & & \\
+        \# & 1 & 1 & & m(\chi) \\ \hline
+        \chi_1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_2 & 1 & -1 & \orbitone{1}{2} \\
+        \end{array}
+      $$
+    </details>
+
+    </details>
+
+    <details>
+    <summary>$H = \langle y \rangle \cong C_2$</summary>
+
+    $$
+        \begin{array}{c|rr|cc}
+        H & 1 & y & & \\
+        \# & 1 & 1 & & m(\chi) \\ \hline
+        \chi_1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_2 & 1 & -1 & \orbitone{1}{1} \\
+        \end{array}
+      $$
+
+    </details>
+
+    <details>
+    <summary>$H = \langle x^2, y \rangle \cong C_2 \times C_2$</summary>
+
+    <p>
+      In this case, the character table of $H$ over $L$ is
+      $$
+        \begin{array}{c|rrrr}
+        H & 1 & x^2 & y & x^2y \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & 1 & -1 & -1 \\
+        \chi_3 & 1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & -1 & -1 & 1
+        \end{array}
+      $$
+      which has trivial action of $\Gal(L/K)$.
+    </p>
+
+    <p>$m(\chi_1) = 1$, as $\chi_1$ is the restriction of the trivial representation $L$ of $C_4 \times C_2$.</p>
+
+    <p>For $\chi_i$ with $i \in \{2,3,4\}$, $m(\chi_i) \mid [L:K] = 2$, and so $m(\chi_i) \in \{1,2\}$.</p>
+
+    <p>
+      Further, $m(\chi_i) = 1$ if and only if $\chi_i$ extends to a semilinear representation of $C_4 \times C_2$ over $L$.
+    </p>
+
+    <p>
+      Such an extension is the same as giving $a \in L$ with
+      $$
+        a \sigma_x(a) = \chi_i(x^2) \: \text{ and }  \: a \sigma_x(\chi_i(y)) = \chi_i(y) a
+      $$
+      where $a$ corresponds to the action of $x$ on $L$.
+    </p>
+
+    <p>Now $\sigma_x(\chi_i(y)) = \chi_i(y)$ for all $i \in \{2,3,4\}$, hence the only condition is that $a \sigma_x(a) = \chi_i(x^2)$.</p>
+
+    <p>There are thus two cases.</p>
+
+    <details>
+    <summary>$-1 \in N_{L / K}(L^{\times})$</summary>
+       $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & x^2 & y & x^2y & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & 1 & -1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1) \text{ or } (4) \text{ or } (8)} \\
+        \chi_4 & 1 & -1 & -1 & 1 & \orbit{1}{1}{(1) \text{ or } (4) \text{ or } (8)}
+        \end{array}
+      $$
+
+      <p>The type of $\chi_3$ and $\chi_4$ are the same, and the value is: 
+          <ul>
+            <li>
+                $(1)$ if $\bQ(i) \subset K$,
+            </li>
+            <li>
+                $(4)$ if $\bQ(i) \subset L$ but $\bQ(i) \not\subset K$, and
+            </li>
+            <li>
+               $(8)$ if $\bQ(i) \not\subset L$.
+            </li>
+          </ul>
+          </p>
+    </details>
+
+    <details>
+    <summary>$-1 \not\in N_{L / K}(L^{\times})$</summary>
+       $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & x^2 & y & x^2 y & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & 1 & -1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & -1 & 1 & -1 & \orbit{1}{2}{(5) \text{ or } (9)} \\
+        \chi_4 & 1 & -1 & -1 & 1 & \orbit{1}{2}{(5) \text{ or } (9)}
+        \end{array}
+      $$
+
+      <p>The type of $\chi_3$ and $\chi_4$ are the same, and the value is: 
+          <ul>
+            <li>
+                $(5)$ if $\bQ(i) \subset L$, and
+            </li>
+            <li>
+               $(9)$ if $\bQ(i) \not\subset L$.
+            </li>
+          </ul>
+          </p>
+    </details>
+
+    </details>
+
+    <details>
+    <summary>$H = \langle x \rangle \cong C_4$</summary>
+
+    <p>
+      Let $i$ denote a square root of $-1$. There are three cases.
+    </p>
+
+    <details>
+      <summary>$\bQ(i) \subset K$</summary>
+      $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & x & x^2 & x^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & i & -1 & -i & \orbit{1}{1}{(1)} \\
+        \chi_4 & 1 & -i & -1 & i & \orbit{1}{1}{(1)}
+        \end{array}
+      $$
+    </details>
+
+    <details>
+      <summary>$\bQ(i) \not\subset K$ and $\bQ(i) \subset L$</summary>
+      $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & x & x^2 & x^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & i & -1 & -i & \orbit{2}{1}{(10)} \\
+        \chi_4 & 1 & -i & -1 & i &
+        \end{array}
+      $$
+    </details>
+
+    <details>
+      <summary>$\bQ(i) \not\subset L$</summary>
+      $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & x & x^2 & x^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 2 & 0 & -2 & 0 & \orbit{1}{1}{(1)}
+        \end{array}
+      $$
+    </details>
+
+    </details>
+
+    <details>
+    <summary>$H = C_4 \times C_2$</summary>
+
+    <p>
+    If $H = C_4 \times C_2$, then $\sigma \colon C_4 \times C_2 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_4 \times C_2$ over $L$. 
+    </p>
+    
+    <p>
+    Writing $i$ for a square root of $-1$, there are two cases.
+    </p>
+
+    <details>
+      <summary>$\bQ(i) \subset L$</summary>
+      $$
+        \begin{array}{c|rrrrrrrr}
+        C_4 \times C_2 & 1 & x & x^2 & x^3 & y & xy & x^2y & x^3 y \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & -1 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & i & -1 & -i & 1 & i & -1 & -i \\
+        \chi_4 & 1 & -i & -1 & i & 1 & -i & -1 & i  \\
+        \chi_5 & 1 & 1 & 1 & 1 & -1 & -1 & -1 & -1 \\
+        \chi_6 & 1 & -1 & 1 & -1 & -1 & 1 & -1 & 1 \\
+        \chi_7 & 1 & i & -1 & -i & -1 & -i & 1 & i \\
+        \chi_8 & 1 & -i & -1 & i & -1 & i & 1 & -i       
+        \end{array}
+      $$
+    </details>
+
+    <details>
+      <summary>$\bQ(i) \not\subset L$</summary>
+      $$
+        \begin{array}{c|rrrrrrrr}
+        C_4 \times C_2 & 1 & x & x^2 & x^3 & y & xy & x^2y & x^3 y \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & 1 & 1 & 1 & -1 & -1 & -1 & -1 \\
+        \chi_3 & 1 & -1 & 1 & -1 & 1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & -1 & 1 & -1 & -1 & 1 & -1 & 1 \\
+        \chi_5 & 2 & 0 & -2 & 0 & 2 & 0 & -2 & 0 \\
+        \chi_6 & 2 & 0 & -2 & 0 & -2 & 0 & 2 & 0      
+        \end{array}
+      $$
+    </details>
+
+    </details>
+
+    <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C4xC2.pdf">
+        <img src="tables_small_groups/table_C4xC2.jpg"
+          alt="Tree of the semilinear character tables of C4xC2"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+
+  </details>
+
+  <details>
+    <summary>$C_2 \times C_2 \times C_2$</summary>
+
+    <p>
+    Write $C_2^3 = C_2 \times C_2 \times C_2 = \langle x \rangle \times \langle y \rangle \times \langle z \rangle$.
+    </p>
+    <p>
+    All subgroups of the same order are identified under some automorphism of $C_2^3$, so it suffices to describe the cases when $H = 1$, $H = \langle x \rangle$, $H = \langle x, y \rangle$ and $H = C_2^3$.
+    </p>
+
+    <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon C_2^3 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $C_2^3$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = \langle x \rangle \cong C_2$</summary>
+      
+      <p>
+        Suppose that $H = \langle x \rangle$. In this case, the exact sequence 
+        $$
+                1 \rightarrow \langle x \rangle \rightarrow C_2^3 \rightarrow  \Gal(L/K) \rightarrow 1
+        $$
+        is split on the left, and so we are in the case of split groups discussed on <a href="families.html">this</a> page. 
+        </p>  
+
+        <p>
+          Now the Galois orbits are just the standard $\Gal(L/K)$-orbits on $\Irr_L(\langle x \rangle)$, and the $m(\chi)$ are simply the classical Schur indices for the extension $L / K$. These are all trivial for $\langle x \rangle \cong C_2$, and thus the semilinear character table is
+          $$
+          \begin{array}{c|rr|cc}
+            C_2 & 1 & x  & & \\
+            \# & 1 & 1 & & m(\chi) \\ \hline
+          \chi_1 & 1 & 1 & \orbitone{1}{1}\\
+          \chi_2 & 1 & -1 & \orbitone{1}{1}
+          \end{array}
+          $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = \langle x, y \rangle \cong C_2^2$</summary>
+      
+      <p>
+        Suppose that $H = \langle x, y \rangle$. In this case, the exact sequence 
+        $$
+                1 \rightarrow \langle x, y \rangle \rightarrow C_2^3 \rightarrow  \Gal(L/K) \rightarrow 1
+        $$
+        is split on the left, and so we are in the case of split groups discussed on <a href="families.html">this</a> page. 
+        </p>  
+
+        <p>
+          Now the Galois orbits are just the standard $\Gal(L/K)$-orbits on $\Irr_L(\langle x, y \rangle)$, and the $m(\chi)$ are simply the classical Schur indices for the extension $L / K$. These are all trivial for $\langle x, y \rangle \cong C_2^2$, and thus the semilinear character table is
+          $$
+          \begin{array}{c|rrrr|ccc}
+            C_2^2 & 1 & x & y & xy & & & \\
+            \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+
+          \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+          \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)}\\
+          \chi_3 & 1 & 1 & -1 & -1 & \orbit{1}{1}{(1)}\\
+          \chi_4 & 1 & -1 & -1 & 1 & \orbit{1}{1}{(1)}
+          \end{array}
+          $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = C_2^3$</summary>
+      
+      <p>
+        If $H = C_2^3$, then $\sigma \colon C_2^3 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $C_2^3$ over $L$, which is
+
+          $$
+        \begin{array}{c|rrrrrrrr}
+         C_2^3 & 1 & x & y & z & xy & yz & xz & xyz \\
+        \# & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & 1 & 1 & -1 & 1 & -1 & -1 & -1 \\
+        \chi_3 & 1 & 1 & -1 & 1 & -1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & 1 & -1 & -1 & -1 & 1 & -1 & 1 \\
+        \chi_5 & 1 & -1 & 1 & 1 & -1 & 1 & -1 & -1 \\
+        \chi_6 & 1 & -1 & 1 & -1 & -1 & -1 & 1 & 1 \\
+        \chi_7 & 1 & -1 & -1 & 1 & 1 & -1 & -1 & 1 \\
+        \chi_8 & 1 & -1 & -1 & -1 & 1 & 1 & 1 & -1
+        \end{array}
+        $$
+
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_C2xC2xC2.pdf">
+        <img src="tables_small_groups/table_C2xC2xC2.jpg"
+          alt="Tree of the semilinear character tables of C2xC2xC2"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <details>
+    <summary>$D_4$, the dihedral group of order 8</summary>
+
+    <p>
+      Write $D_4 = \langle a,b \mid a^4, b^2, bab = a^{-1} \rangle$.
+    </p>
+
+    <p>
+      There are six normal subgroups of $D_4$, of which $\langle a^2, b \rangle$ and $\langle a^2, a b \rangle$ are identified under some automorphism of $D_4$.
+    </p>
+
+    <p>
+      It therefore suffices to examine the following five possibilities for $H$.
+    </p>
+
+    <details>
+<summary>$H = 1$</summary>
+      
+      <p>
+        Here $\sigma \colon D_4 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $D_4$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+    </details>
+
+    <details>
+      <summary>$H = \langle a^2 \rangle \cong C_2$</summary>
+
+      <p>
+        The character table of $H$ over $L$ is
+        $$
+        \begin{array}{c|rr}
+        C_2 & 1 & a^2 \\
+        \# & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 \\
+        \chi_2 & 1 & -1
+        \end{array}
+        $$
+        with trivial action of $\Gal(L/K)$.
+      </p>
+
+      <p>
+        The semilinear representation of $D_4$ over $L$ defined by the trivial representation of $D_4$ over $K$ is an extension of $\chi_1$, hence $m(\chi_1) = 1$.
+      </p>
+
+      <p>
+        The semilinear representation of $D_4$ over $L$ defined by the unique $2$-dimensional irreducible representation of $D_4$ over $K$ is an extension of $2 \chi_2$, hence $m(\chi_2) = 1$ or $m(\chi_2) = 2$.
+      </p>
+
+      <p>
+        To determine which, let $L_a \coloneqq L^{\sigma_a}$, and $L_b \coloneqq L^{\sigma_b}$.
+      </p>
+
+      <p>
+        As $L$ has characteristic $\neq 2$, we may write $L_a = K(\sqrt{d})$ for some $d \in K$, which is unique up to multiplication by $(K^{\times})^2$.
+      </p>
+
+      <p>
+        The two cases for $m(\chi_2)$ come down to whether or not $-d \in N_{L_b / K}(L_b^{\times})$.
+      </p>
+    
+      <p>
+        Indeed, an extension of $\chi_2$ is the same as giving $x,y \in L$ with 
+        $$
+        x\sigma_a(x) = - 1 \: \text{, } \: y \sigma_b(y) = 1 \: \text{ and } \: x \sigma_a(y) (\sigma_a\sigma_b)(x) = y.
+        $$
+      </p>
+
+      <p>
+        Given $\mu \in L_b$ with $\mu \sigma_a(\mu) = -d$, we can set $x \coloneqq \mu / \sqrt{d}$ and $y = 1$, which satisfies the above.
+      </p>
+
+      <p>
+        Conversely, given such a pair $(x,y) \in L^2$, we may assume that $y = 1$. Indeed, the restriction of the semilinear representation this pair defines to $\langle b \rangle$ is trivial, as all semilinear representations of $C_2$ acting non-trivially on a field are. One may thus change basis so that $b$ acts by $1$.
+      </p>
+
+      <p>
+        Our new conditions on $x$ are simply that 
+        $$
+        x\sigma_a(x) = - 1 \: \text{ and } \: x(\sigma_a\sigma_b)(x) = 1.
+        $$
+      </p>
+
+      <p>
+        Equivalently, 
+        $$
+        x\sigma_a(x) = - 1 \: \text{ and } \: \sigma_b(x) = -x.
+        $$
+      </p>
+
+      <p>
+        We have that $1, \sqrt{d}$ is a basis of $L_a / K$, and thus also a basis of $L / L_b$. Writing $x = u + v \sqrt{d}$ for $u,v \in L_b$, the condition that $\sigma_b(x) = -x$ and the fact that $\sigma_b(\sqrt{d}) = - \sqrt{d}$ forces $u = 0$.
+      </p>
+
+      <p>
+        The remaining condition on $x$ is simply that $x\sigma_a(x) = - 1$, or equivalently that 
+       $$
+       v \sigma_a(v) = - \frac{1}{d}.
+       $$
+      </p>
+
+      <p>
+        We therefore have that
+        $$
+          N_{L_b / K}(1/v) = \frac{1}{v \sigma_a(v)} = -d
+        $$
+        and hence $-d \in N_{L_b / K}(L_b^{\times})$.
+      </p>
+
+      <p>
+        In summary, the two cases for the semilinear character table of $D_4$ over $L$ are the following.
+      </p>
+
+      <details>
+        <summary>$-d \in N_{L_b / K}(L_b^{\times})$</summary>
+        $$
+        \begin{array}{c|rr|cc}
+        C_2 & 1 & a^2 & & \\
+        \# & 1 & 1 & & m(\chi) \\ \hline
+        \chi_1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_2 & 1 & -1 & \orbitone{1}{1} 
+        \end{array}
+        $$
+      </details>
+
+      <details>
+        <summary>$-d \not\in N_{L_b / K}(L_b^{\times})$</summary>
+        $$
+        \begin{array}{c|rr|cc}
+        C_2 & 1 & a^2 & & \\
+        \# & 1 & 1 & & m(\chi) \\ \hline
+        \chi_1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_2 & 1 & -1 & \orbitone{1}{2} 
+        \end{array}
+        $$
+      </details>
+      
+    </details>
+
+    <details>
+      <summary>$H = \langle a \rangle \cong C_4$</summary>
+
+      <p>
+        In this case $\Gal(L/K)$ has order two - we write $\sigma$ for the non-trivial element.
+      </p>
+
+      <p>
+        Generally, for a representation of $H$ where $a$ acts by $A \in \GL_m(L)$, an extension to a semilinear representation of $D_4$ over $L$ is the same as the data of a matrix $B$ with 
+        $$
+          B \sigma(B) = I_m \: \text{ and } \: AB = B \sigma(A^{-1}).
+        $$
+      </p>
+
+      <p>
+        There are three possibilities for the character table of $C_4$ over $L$ and its action of $\Gal(L/K)$.
+      </p>
+
+    <details>
+      <summary>$\bQ(i) \subset K$</summary>
+
+      <p>
+        In this case the character table of $C_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        H & 1 & a & a^2 & a^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1  \\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & i & -1 & -i  \\
+        \chi_4 & 1 & -i & -1 & i 
+        \end{array}
+      $$
+      and the orbits of $\Gal(L/K)$ are $\{\chi_1\}$, $\{\chi_2\}$, and $\{\chi_3, \chi_4\}$.
+      </p>
+
+      <p>
+        Both $\chi_1$ and $\chi_2$ correspond to $A = (1) \in \GL_1(L)$ and $A = (-1) \in \GL_1(L)$ respectively, and so these both extend to semilinear representations by taking $B = (1)$.
+      </p>
+
+      <p>
+        The semilinear Schur index of $\chi_3$ and $\chi_4$ is $1$, as the stabiliser in $\Gal(L/K)$ is trivial.
+      </p>
+      <p>
+        The semilinear character table of $D_4$ over $L$ is thus
+        $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a & a^2 & a^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & i & -1 & -i & \orbit{2}{1}{(1)} \\
+        \chi_4 & 1 & -i & -1 & i &
+        \end{array}
+      $$
+      </p>
+    </details>
+
+    <details>
+      <summary>$\bQ(i) \not\subset K$ and $\bQ(i) \subset L$</summary>
+      <p>
+        In this case the character table of $C_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        H & 1 & a & a^2 & a^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1  \\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & i & -1 & -i  \\
+        \chi_4 & 1 & -i & -1 & i 
+        \end{array}
+      $$
+      and the action of $\Gal(L/K)$ is trivial.
+      </p>
+
+      <p>
+        We may check that all $\chi_i$ extend to a semilinear representation, taking $B = (1)$, for each $A = (\chi_i(a))$.
+      </p>
+
+      <p>
+        Indeed, the only thing to check is that $AB = B \sigma(A^{-1})$, which is satisfied in each case because $\sigma(\chi_i(a)) = \chi_i(a)^{-1}$ for all $i$.
+      </p>
+
+      <p>
+        The semilinear character table of $D_4$ over $L$ is thus
+        $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a & a^2 & a^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & i & -1 & -i & \orbit{1}{1}{(12)} \\
+        \chi_4 & 1 & -i & -1 & i & \orbit{1}{1}{(12)} \\
+        \end{array}
+      $$
+      </p>
+    </details>
+
+    <details>
+      <summary>$\bQ(i) \not\subset L$</summary>
+
+      <p>
+        In this case the character table of $C_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        H & 1 & a & a^2 & a^3  \\
+        \# & 1 & 1 & 1 & 1  \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1  \\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 2 & 0 & -2 & 0 
+        \end{array}
+      $$
+      and the action of $\Gal(L/K)$ is trivial.
+      </p>
+
+      <p>
+        Both $\chi_1$ and $\chi_2$ correspond to $A = (1) \in \GL_1(L)$ and $A = (-1) \in \GL_1(L)$ respectively, and so these both extend to semilinear representations by taking $B = (1)$.
+      </p>
+
+      <p>
+        For $\chi_3$, one can take a model of corresponding matrix representation to be
+        $$
+            A  = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \text{ so } A^{-1}  = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}.
+        $$
+      </p>
+
+      <p>
+        We may therefore explicitly define an extension of $\chi_3$ by taking
+        $$
+            B  = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}.
+        $$
+      </p>
+
+      <p>
+        The semilinear character table of $D_4$ over $L$ is thus
+      $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a & a^2 & a^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 2 & 0 & -2 & 0 & \orbit{1}{1}{(3)}
+        \end{array}
+      $$
+      </p>
+    </details>
+
+    </details>
+
+    <details>
+      <summary>$H = \langle a^2, b \rangle \cong C_2 \times C_2$</summary>
+
+      <p>
+        In this case $\Gal(L/K)$ has order two - we write $\sigma$ for the non-trivial element.
+      </p>
+
+      <p>
+        Generally, for a representation of $H$ where $b$ acts by $B \in \GL_m(L)$ and $a^2$ acts by $C \in \GL_m(L)$, an extension to a semilinear representation of $D_4$ over $L$ is the same as the data of a matrix $A$ with 
+        $$
+          A \sigma(A) = C \: \text{ and } \: A\sigma(B) = B \sigma(A^{-1}).
+        $$
+      </p>
+
+      <p>
+        The character table of $H$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        H & 1 & a^2 & b & a^2b \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1\\
+        \chi_2 & 1 & 1 & -1 & -1 \\
+        \chi_3 & 1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & -1 & -1 & 1
+        \end{array}
+        $$
+        and the $\Gal(L/K)$-orbits are $\{\chi_1\}$, $\{\chi_2\}$, and $\{\chi_3, \chi_4\}$.
+      </p>
+
+      <p>
+        In terms of the $(B,C) \subset \GL_1(L)$ as above, $\chi_1$ and $\chi_2$ correspond to the pairs $((1), (1))$ and $((-1), (1))$ respectively, and thus these both extend to semilinear representations by taking $A = (1)$.
+      </p>
+
+      <p>
+        The semilinear Schur index of $\chi_3$ and $\chi_4$ is $1$, as the stabiliser in $\Gal(L/K)$ is trivial.
+      </p>
+
+      <p>The semilinear character table of $D_4$ over $L$ is thus
+        $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a^2 & b & a^2b & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & 1 & -1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & -1 & 1 & -1 & \orbit{2}{1}{(2)} \\
+        \chi_4 & 1 & -1 & -1 & 1 &
+        \end{array}
+        $$
+      </p>
+
+    </details>
+
+
+    <details>
+      <summary>$H = D_4$</summary>
+      
+      <p>
+        If $H = D_4$, then $\sigma \colon D_4 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $D_4$ over $L$, which is
+
+          $$
+        \begin{array}{c|rrrrr}
+         D_4 & 1 & a^2 & a & b & ab \\
+        \# & 1 & 1 & 2 & 2 & 2 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & 1 & 1 & -1 & -1 \\
+        \chi_3 & 1 & 1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & 1 & -1 & -1 & 1 \\
+        \chi_5 & 2 & -2 & 0 & 0 & 0
+        \end{array}
+        $$
+
+      </p>
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_D4.pdf">
+        <img src="tables_small_groups/table_D4.jpg"
+          alt="Tree of the semilinear character tables of D4"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <details>
+    <summary>$Q_8$, the quaternion group</summary>
+
+    <p>
+      Write $Q_8 = \langle a,b \mid a^4, a^2 = b^2, bab^{-1} = a^{-1} \rangle$.
+    </p>
+
+    <p>
+      There are six normal subgroups of $Q_8$, of which $\langle a \rangle$, $\langle b \rangle$ and $\langle ab \rangle$ are identified under some automorphism of $Q_8$.
+    </p>
+
+    <p>
+      It therefore suffices to examine the following four possibilities for $H$.
+    </p>
+
+    <details>
+<summary>$H = 1$</summary>
+      
+      <p>
+        Here $\sigma \colon Q_8 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $Q_8$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+    </details>
+
+    <details>
+      <summary>$H = \langle a^2 \rangle \cong C_2$</summary>
+
+      <p>The character table of $H$ over $L$ is
+        $$
+        \begin{array}{c|rr}
+        C_2 & 1 & a^2\\
+        \# & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 \\
+        \chi_{2} & 1 & -1 \\
+        \end{array}
+        $$
+      </p>
+
+      <p>
+        The semilinear Schur index $m(\chi_1) = 1$ as $\chi_1$ extends to the trivial semilinear representation of $Q_8$ over $L$.
+      </p>
+
+      <p>It remains to determine $m(\chi_2)$, which could have value $1, 2$ or $4$.</p>
+
+      <p>To determine which possibility occurs, let $L_a \coloneqq L^{\sigma_a}$ and $L_b \coloneqq L^{\sigma_b}$.</p>
+
+      <p>
+        Take $\alpha, \beta \in K$ with $L_a = K(\sqrt{\beta})$ and $L_b = K(\sqrt{\alpha})$.
+      </p>
+
+      <p>
+        From the correspondence between irreducible semilinear representations and $\Gal(L/K)$-orbits of irreducible characters of $H$, the semilinear group ring decomposes as
+        $$
+        L \rtimes Q_8 = M_4(K) \times A
+        $$
+        for the central simple algebra $A$ over $K$ given as the quotient of $L \rtimes Q_8$ by the central idempotent $e = \frac{1}{2}(1 + a^2)$, so
+        $$
+          A = L \langle a,b \rangle / (a^2 = - 1 = b^2, \: ab = -ba, \: a \lambda = \sigma_a(\lambda) a, \: b \lambda = \sigma_b(\lambda) b).
+        $$
+        where $\lambda \in L$.
+      </p>
+
+      <p>
+        Furthermore, $m(\chi_2)$ is the index of $A$. For example, $m(\chi_2) = 1$ if and only if $A \cong M_4(K)$.
+      </p>
+
+      <p>
+        To compute the index of $A$, we may use the $K$-basis $1, \sqrt{\alpha}, \sqrt{\beta}, \sqrt{\alpha \beta}$ of $L$ to describe $A$.
+      </p>
+
+      <p>
+        Consider the $K$-subalgebras $Q_1 \coloneqq \langle \sqrt{\alpha}, a \rangle$, $Q_2 \coloneqq \langle \sqrt{\beta}, \sqrt{\alpha} b \rangle$.
+      </p>
+
+      <p>
+        Both are quaternion algebras $Q_1 = (\alpha, -1)_K$, $Q_2 = (\beta, -\alpha)_K$, and elements of $Q_1$ commute with elements of $Q_2$.
+      </p>
+
+      <p>
+        Thus the map
+        $$
+        (\alpha, -1)_K \otimes_K (\beta, -\alpha)_K \rightarrow A
+        $$
+        is well-defined, and thus an isomorphism as both are central simple over $K$ of dimension $16$.
+      </p>
+
+      <p>
+        We can make this nicer: $[A] = (\alpha, -1) + (\beta, -\alpha) \in \Br(K)[2]$, and thus using the bilinearity and symmetry of $(-,-)$,
+        $$
+            [A] = (\alpha, -1) + (\beta, -1) + (\alpha, \beta).
+        $$
+        We similarly have that
+        $$
+            (-\alpha, -\beta) = (-1, -1) + (\alpha, -1) + (\beta, -1) + (\alpha, \beta) \in \Br(K)[2],
+        $$
+        and all elements are $2$-torsion, hence
+        $$
+          [A] = (-\alpha, -\beta) + (-1, -1),
+        $$
+        and thus
+        $$
+          A \cong (-\alpha, -\beta)_K \otimes_K (-1, -1)_K
+        $$
+        as $A$ has dimension $16$.
+      </p>
+
+      <p>
+        Thus $A$ is a tensor product of quaternion algebras, hence we can characterise the structure of $A$ in terms of the Albert quadratic form of this pair of quaternion algebras:
+        $$
+          q \coloneqq \langle \alpha, \beta, \alpha \beta \rangle \perp \langle -1, -1, -1 \rangle = \alpha x^2 + \beta y^2 + \alpha \beta z^2 - (u^2 + v^2 + w^2).
+        $$
+      </p>
+
+      <p>
+        Albert's Theorem (see Lam's book on quadratic forms over fields, Thm. III.4.8), says that $A$ is a division algebra (equivalently $A$ has index $4$, so $m(\chi_2) = 4$) if and only if $q$ is anisotropic (has no non-zero solutions).
+      </p>
+
+      <p>
+        We note that this case is impossible if $K$ is a number field, where the index equals the order in $\Br(K)[2]$.
+      </p>
+
+      <p>
+        One can also use $q$ to decide if $A$ has index $1$ or $2$, as follows.
+      </p>
+
+      <p>
+        $A$ has index $1$ if and only if $[A]$ is trivial in $\Br(K)[2]$, so if and only if $(-\alpha, -\beta) = (-1, -1)$ in $\Br(K)[2]$, or equivalently that the corresponding quaternion algebras are isomorphic:
+        $$
+          (-\alpha, -\beta)_K \cong (-1, -1)_K.
+        $$
+        </p>
+
+      <p>
+        From [Lam, Thm. III.2.5], this is equivalent to the quadratic forms $\langle \alpha, \beta, -\alpha \beta \rangle \cong \langle -1, -1, -1 \rangle$ (that these quadratic forms are isometric).
+      </p>
+
+      <p>
+        By Witt's Cancellation Theorem, this is equivalent to an isometry
+        $$
+          q = \langle \alpha, \beta, \alpha \beta \rangle \perp \langle -1, -1, -1 \rangle \cong \langle 1, 1, 1, -1, -1, -1 \rangle,
+        $$
+        which is exactly the statement that the form $q$ is <em>hyperbolic</em>.
+      </p>
+
+      <p>
+        In summary, we have three possibilities, depending on the quadratic form $q$.
+      </p>
+
+      <details>
+        <summary>$q$ is hyperbolic</summary>
+        $$
+        \begin{array}{c|rr|cc}
+        C_2 & 1 & a^2 & & \\
+        \# & 1 & 1 & & m(\chi) \\ \hline
+        \chi_1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_{2} & 1 & -1 & \orbitone{1}{1} \\
+        \end{array}
+        $$
+      </details>
+
+      <details>
+        <summary>$q$ is isotropic, not hyperbolic</summary>
+        $$
+        \begin{array}{c|rr|cc}
+        C_2 & 1 & a^2 & & \\
+        \# & 1 & 1 & & m(\chi) \\ \hline
+        \chi_1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_{2} & 1 & -1 & \orbitone{1}{2} \\
+        \end{array}
+        $$
+      </details>
+
+      <details>
+        <summary>$q$ is anisotropic</summary>
+        $$
+        \begin{array}{c|rr|cc}
+        C_2 & 1 & a^2 & & \\
+        \# & 1 & 1 & & m(\chi) \\ \hline
+        \chi_1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_{2} & 1 & -1 & \orbitone{1}{4} \\
+        \end{array}
+        $$
+      </details>
+
+    </details>
+
+    <details>
+      <summary>$H = \langle a \rangle \cong C_4$</summary>
+
+      <p>
+        In this case $\Gal(L/K)$ has order two - we write $\sigma$ for the non-trivial element.
+      </p>
+
+      <p>
+        Generally, for a representation of $H$ where $a$ acts by $A \in \GL_m(L)$, an extension to a semilinear representation of $Q_8$ over $L$ is the same as the data of a matrix $B$ with 
+        $$
+          B \sigma(B) = A^2 \: \text{ and } \: AB = B \sigma(A^{-1}).
+        $$
+      </p>
+
+      <p>
+        There are three possibilities for the character table of $C_4$ over $L$ and its action of $\Gal(L/K)$.
+      </p>
+
+    <details>
+      <summary>$\bQ(i) \subset K$</summary>
+
+      <p>
+        In this case the character table of $C_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        H & 1 & a & a^2 & a^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1  \\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & i & -1 & -i  \\
+        \chi_4 & 1 & -i & -1 & i 
+        \end{array}
+      $$
+      and the orbits of $\Gal(L/K)$ are $\{\chi_1\}$, $\{\chi_2\}$, and $\{\chi_3, \chi_4\}$.
+      </p>
+
+      <p>
+        Both $\chi_1$ and $\chi_2$ correspond to $A = (1) \in \GL_1(L)$ and $A = (-1) \in \GL_1(L)$ respectively, and so these both extend to semilinear representations by taking $B = (1)$.
+      </p>
+
+      <p>
+        The semilinear Schur index of $\chi_3$ and $\chi_4$ is $1$, as the stabiliser in $\Gal(L/K)$ is trivial.
+      </p>
+      <p>
+        The semilinear character table of $Q_8$ over $L$ is thus
+        $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a & a^2 & a^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & i & -1 & -i & \orbit{2}{1}{(2)} \\
+        \chi_4 & 1 & -i & -1 & i &
+        \end{array}
+      $$
+      </p>
+    </details>
+
+    <details>
+      <summary>$\bQ(i) \not\subset K$ and $\bQ(i) \subset L$</summary>
+      <p>
+        In this case the character table of $C_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        H & 1 & a & a^2 & a^3 \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1  \\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 1 & i & -1 & -i  \\
+        \chi_4 & 1 & -i & -1 & i 
+        \end{array}
+      $$
+      and the action of $\Gal(L/K)$ is trivial.
+      </p>
+
+      <p>
+        Both $\chi_1$ and $\chi_2$ correspond to $A = (1) \in \GL_1(L)$ and $A = (-1) \in \GL_1(L)$ respectively, and so these both extend to semilinear representations by taking $B = (1)$.
+      </p>
+
+      <p>
+        To understand if $\chi_i$ for $i \in \{3,4\}$ extends to a semilinear representation of $Q_8$ over $L$, from above is equivalent to finding $B = (b) \in \GL_1(L)$ with 
+        $$
+          b \sigma(b) = -1 \: \text{ and } \: \chi_i(a) b = b \sigma(\chi_i(a)^{-1}).
+        $$
+        and $\sigma(\chi_i(a)^{-1}) = \chi_i(a)$, hence the only condition is that $b \sigma(b) = -1$. 
+      </p>
+
+      <p>
+        There are thus two cases for the semilinear character table of $Q_8$ over $L$.
+      </p>
+
+      <details>
+        <summary>$-1 \in N_{L/K}(L^{\times})$</summary>
+          $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a & a^2 & a^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & i & -1 & -i & \orbit{1}{1}{(12)} \\
+        \chi_4 & 1 & -i & -1 & i & \orbit{1}{1}{(12)} \\
+        \end{array}
+      $$
+      </details>
+
+      <details>
+        <summary>$-1 \not\in N_{L/K}(L^{\times})$</summary>
+        $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a & a^2 & a^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 1 & i & -1 & -i & \orbit{1}{2}{(15)} \\
+        \chi_4 & 1 & -i & -1 & i & \orbit{1}{2}{(15)} \\
+        \end{array}
+      $$
+      </details>
+    </details>
+
+    <details>
+      <summary>$\bQ(i) \not\subset L$</summary>
+
+      <p>
+        In this case the character table of $C_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        H & 1 & a & a^2 & a^3  \\
+        \# & 1 & 1 & 1 & 1  \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1  \\
+        \chi_2 & 1 & -1 & 1 & -1 \\
+        \chi_3 & 2 & 0 & -2 & 0 
+        \end{array}
+      $$
+      and the action of $\Gal(L/K)$ is trivial.
+      </p>
+
+      <p>
+        Both $\chi_1$ and $\chi_2$ correspond to $A = (1) \in \GL_1(L)$ and $A = (-1) \in \GL_1(L)$ respectively, and so these both extend to semilinear representations by taking $B = (1)$.
+      </p>
+
+      <p>
+        There are two options for $m(\chi_3)$: either $m(\chi_3) = 1$ or $m(\chi_3) = 2$.
+      </p>
+
+      <p>
+        $m(\chi_3) = 1$ if and only if $\chi_3$ extends to a semilinear representation of $Q_8$ over $L$.
+      </p>
+
+      <p>
+        Write $L = K(\sqrt{d})$ for some $d \in K$, unique up to multiplication by $(K^{\times})^2$. 
+      </p>
+
+      <p>
+        We claim that $m(\chi_3) = 1$ if and only if $d = x^2 + y^2 + z^2$ for some $x,y,z \in K$.
+      </p>
+
+      <p>
+        For $\chi_3$, one can take a model of corresponding matrix representation to be
+        $$
+            A  = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}, \text{ so } A^{-1}  = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}.
+        $$
+      </p>
+
+      <p>
+        Therefore, from the above, giving an extension is the same as finding $B \in \GL_2(L)$ with 
+        $$
+          B \sigma(B) = - I_2 \: \text{ and } \: AB = B A^{-1}.
+        $$
+      </p>
+
+      <p>
+        Suppose first that $d = x^2 + y^2 + z^2$ for some $x,y,z \in K$.
+      </p>
+
+      <p>
+        We can take $B$ to be
+        $$
+            B  = \frac{-x + \sqrt{d}}{y^2 + z^2}\begin{pmatrix} z & y \\ y & -z \end{pmatrix},
+        $$
+        which one can easily check satisfies the two required identities.
+      </p>
+
+      <p>
+        Conversely, suppose that we are given such a $B \in \GL_2(L)$. 
+      </p>
+    
+      <p>
+        From the condition that $AB = B A^{-1}$, we obtain that $B$ has the form
+        $$
+            \begin{pmatrix} u & v \\ v & -u \end{pmatrix}
+        $$
+        for some $u, v \in L$.
+      </p>
+
+      <p>
+        Write $u = u_0 + u_1 \sqrt{d}$, and $v = v_0 + v_1 \sqrt{d}$ for some $u_0, u_1, v_0, v_1 \in K$.
+      </p>
+
+      <p>
+        From the condition that $B\sigma(B) = - I_2$, we have that, for $\lambda \coloneqq u_1^2 + v_1^2$,
+        $$
+          u_0^2 + v_0^2 + 1 = d \lambda, \qquad u_0 v_1 = u_1 v_0.
+        $$
+      </p>
+
+      <p>
+        If $\lambda = 0$, then $u_0^2 + v_0^2 = -1$, hence
+        $$
+          d = \left( \frac{d+1}{2} \right)^2 - \left( \frac{d-1}{2} \right)^2 = \left( \frac{d+1}{2} \right)^2 + \left( \frac{u_0(d-1)}{2} \right)^2 + \left( \frac{v_0(d-1)}{2} \right)^2.
+        $$
+      </p>
+
+      <p>
+        If instead $\lambda \neq 0$, then $(u_0,v_0) = t (u_1,v_1)$ for some $t \in K$, by the second condition.
+      </p>
+
+      <p>
+        Combining with the first condition, we have that $t^2 \lambda + 1 = d \lambda$, and thus
+        $$
+            d = t^2 + \frac{1}{\lambda} = t^2 + \left(\frac{u_1}{\lambda}\right)^2 + \left(\frac{v_1}{\lambda}\right)^2.
+        $$
+      </p>
+
+      <p>
+        In summary, the two cases for the semilinear character table of $Q_8$ over $L$ are thus the following.
+      </p>
+
+        <details>
+          <summary>$d$ is the sum of three squares of $K$</summary>
+          $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a & a^2 & a^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 2 & 0 & -2 & 0 & \orbit{1}{1}{(3) \text{ or } (6) \text{ or } (8)}
+        \end{array}
+      $$
+       <p>Here the type of $\chi_3$ is 
+          <ul>
+            <li>
+                $(3)$ if $-1$ is the sum of two squares in $K$,
+            </li>
+            <li>
+                $(6)$ if $-1$ is the sum of two squares in $L$ but not in $K$, and
+            </li>
+            <li>
+               $(8)$ if $-1$ is not the sum of two squares in $L$.
+            </li>
+          </ul>
+          </p>
+        </details>
+
+        <details>
+          <summary>$d$ is not the sum of three squares of $K$</summary>
+          $$
+        \begin{array}{c|rrrr|ccc}
+        H & 1 & a & a^2 & a^3 & & & \\
+        \# & 1 & 1 & 1 & 1 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+        \chi_2 & 1 & -1 & 1 & -1 & \orbit{1}{1}{(1)} \\
+        \chi_3 & 2 & 0 & -2 & 0 & \orbit{1}{2}{(7) \text{ or } (9)}
+        \end{array}
+      $$
+      <p>Here type of $\chi_3$ is 
+          <ul>
+            <li>
+                $(7)$ if $-1$ is the sum of two squares in $L$, and
+            </li>
+            <li>
+               $(9)$ if $-1$ is not the sum of two squares in $L$.
+            </li>
+          </ul>
+          </p>
+        </details>
+    </details>
+
+    </details>
+
+    <details>
+      <summary>$H = Q_8$</summary>
+
+      <p>
+        If $H = Q_8$, then $\sigma \colon Q_8 \rightarrow \Aut(L)$ is trivial, and so the semilinear character table is simply the ordinary character table of $Q_8$ over $L$, for which there are two options.
+      </p>
+
+      <p>
+        These two options come from the fact that over $\bQ$, the unique irreducible representation of $Q_8$ of dimension $> 1$ is the natural action of $Q_8$ on the left of the $4$-dimensional division algebra $\mathbb{H}_{\bQ} = (-1,-1)_{\bQ}$, and this algebra splits over $L$ if and only if $-1$ is the sum of two squares of $L$.
+      </p>
+
+      <details>
+        <summary>$-1$ is the sum of two squares of $L$</summary>
+           $$
+        \begin{array}{c|rrrrr}
+         Q_8 & 1 & a^2 & a & b & ab \\
+        \# & 1 & 1 & 2 & 2 & 2 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & 1 & 1 & -1 & -1 \\
+        \chi_3 & 1 & 1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & 1 & -1 & -1 & 1 \\
+        \chi_5 & 2 & -2 & 0 & 0 & 0
+        \end{array}
+        $$
+      </details>
+
+      <details>
+        <summary>$-1$ is not the sum of two squares of $L$</summary>
+        $$
+        \begin{array}{c|rrrrr}
+         Q_8 & 1 & a^2 & a & b & ab \\
+        \# & 1 & 1 & 2 & 2 & 2 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & 1 & 1 & -1 & -1 \\
+        \chi_3 & 1 & 1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & 1 & -1 & -1 & 1 \\
+        \chi_5 & 4 & -4 & 0 & 0 & 0
+        \end{array}
+        $$
+      </details>
+
+  </details>
+
+  <hr>
+
+    <details>
+      <summary>Tree of Character Tables</summary>
+      <p style="text-align: center;">
+      <a href="/tables_small_groups/table_Q8.pdf">
+        <img src="tables_small_groups/table_Q8.jpg"
+          alt="Tree of the semilinear character tables of Q8"
+          style="max-width: 80%; height: auto;">
+      </a>
+      </p>
+    </details>
+
+  </details>
+
+  <!-- <details>
+    <summary>$C_9$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$C_3 \times C_3$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$C_{10}$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$D_{5}$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$C_{11}$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$C_{12}$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$C_{6} \times C_2$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$D_{6}$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$A_4$, the alternating group of order $12$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details>
+
+  <details>
+    <summary>$\mathrm{Dic}_{3}$, the dicyclic group of order $12$</summary>
+
+    $$
+    \begin{array}{c|rrr}
+    S_3 & 1 & (12) & (123) \\
+    \# & 1 & 3 & 2 \\ \hline
+    \chi_1 & 1 & 1 & 1 \\
+    \chi_2 & 1 & -1 & 1 \\
+    \chi_3 & 2 & 0 & -1
+    \end{array}
+    $$
+  </details> -->
+
+  <details>
+    <summary>$S_4$, the symmetric group of order $24$</summary>
+
+    <p>There are four options for $H$, namely $1$, $V_4 = \{1, (12)(34), (13)(24), (14)(23)\}$, $A_4$ or $S_4$.</p>
+
+   <details>
+      <summary>$H = 1$</summary>
+      
+      <p>
+        If $H = 1$, then $\sigma \colon S_4 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $S_4$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+  </details>
+
+  <details>
+      <summary>$H = V_4$</summary>
+      
+      <p>
+        Suppose that $H = V_4$. The character table of $V_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        V_4 & 1 & (12)(34) & (13)(24) & (14)(23) \\
+        \# & 1 & 1 & 1 & 1 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & 1 & -1 & -1 \\
+        \chi_3 & 1 & -1 & 1 & -1 \\
+        \chi_4 & 1 & -1 & -1 & 1
+        \end{array}
+        $$
+      </p>
+
+      <p>
+        There are two $\Gal(L/K)$-orbits, the three non-trivial characters forming a single $\Gal(L/K)$-orbit.
+      </p>
+
+      <p>Now $m(\chi_1) = 1$, as the trivial representation of $V_4$ extends to the trivial semilinear representation $L$ of $S_4$.</p>
+
+      <p>
+        For the remaining orbit, the stabiliser in $\Gal(L/K)$ has order two, and so $m(\chi_2) = m(\chi_3) = m(\chi_4)$ is either $1$ or $2$.
+      </p>
+
+      <p>
+        In fact it is 1, as the representation defining the character $\chi_2 + \chi_3 + \chi_4$ of $V_4$ extends to a semilinear representation of $S_4$. 
+      </p>
+
+      <p>
+        In fact, it even extends to a linear representation of $S_4$ over $K$, which defines the required semilinear extension using the same matrices.
+      </p>
+
+      <p>
+        As a linear extension to $S_4$ over $K$ one can take either of the two irreducible representations over $\bQ$ of dimension $3$:
+              $$
+\begin{array}{c|rrrrr}
+S_4 & 1 & (12) & (12)(34) & (123) & (1234) \\
+\# & 1 & 6 & 3 & 8 & 6 \\ \hline
+\chi_1 & 1 & 1 & 1 & 1 & 1 \\
+\chi_2 & 1 & -1 & 1 & 1 & -1 \\
+\chi_3 & 2 & 0 & 2 & -1 & 0 \\
+\chi_4 & 3 & 1 & -1 & 0 & -1 \\
+\chi_5 & 3 & -1 & -1 & 0 & 1
+\end{array}
+$$
+      </p>
+      
+      <p>
+        Indeed, these restrict to $\chi_2 + \chi_3 + \chi_4$ on $V_4$.
+      </p>
+
+      <p>
+        Therefore, the semilinear character table of $S_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr|cc}
+        V_4 & 1 & (12)(34) & (13)(24) & (14)(23) & & m(\chi) \\
+        \# & 1 & 1 & 1 & 1 & & \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbitone{1}{1} \\
+        \chi_2 & 1 & 1 & -1 & -1 & \orbitone{3}{1} \\
+        \chi_3 & 1 & -1 & 1 & -1 & \\
+        \chi_4 & 1 & -1 & -1 & 1 &
+        \end{array}
+        $$
+      </p>
+  </details>
+
+
+  <details>
+<summary>$H = A_4$</summary>
+  
+      <p>
+          For $H = A_4$, all $m(\chi)$ are trivial, as shown in <a href="https://arxiv.org/abs/2611.24427"> <em>Dyson's Tenfold Way, Revisited</em></a>.
+      </p>
+
+      <p>
+        In particular, everything is determined by the character table of $A_4$ over $L$ with its $\Gal(L/K)$-action.
+      </p>
+
+      <p>There are first two cases for the character table of $A_4$ over $L$:
+
+      <details>
+        <summary>$\bQ(\zeta_3) \subset L$</summary>
+
+        <p> If $\bQ(\zeta_3) \subset L$ then the character table of $A_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        A_4 & 1 & (12)(34) & (123) & (132) \\
+        \# & 1 & 3 & 4 & 4 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 1 & 1 & \zeta_3 & \zeta_3^2 \\
+        \chi_3 & 1 & 1 & \zeta_3^2 & \zeta_3 \\
+        \chi_4 & 3 & -1 & 0 & 0
+        \end{array}
+        $$
+        </p>
+
+        <p>
+          There are then two options for the $\Gal(L/K)$ action:
+
+          <details>
+        <summary>$\bQ(\zeta_3) \subset K$</summary>
+
+        <p> If $\bQ(\zeta_3) \subset K$ then the action of $\Gal(L/K)$ swaps the two non-trivial characters of dimension $1$ and fixes all others, hence the semilinear character table is:
+        $$
+        \begin{array}{c|rrrr|ccc}
+        A_4 & 1 & (12)(34) & (123) & (132) & & \\
+        \# & 1 & 3 & 4 & 4 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & 1 & \zeta_3 & \zeta_3^2 & \orbit{2}{1}{(2)}\\
+        \chi_3 & 1 & 1 & \zeta_3^2 & \zeta_3 & \\
+        \chi_4 & 3 & -1 & 0 & 0 & \orbit{1}{1}{(1)}
+        \end{array}
+        $$
+      </p>
+      </details>
+
+      <details>
+        <summary>$\bQ(\zeta_3) \not\subset K$</summary>
+
+        <p> If $\bQ(\zeta_3) \not\subset K$ then the action of $\Gal(L/K)$ fixes all characters, hence the semilinear character table is:
+        $$
+        \begin{array}{c|rrrr|ccc}
+        A_4 & 1 & (12)(34) & (123) & (132) & & \\
+        \# & 1 & 3 & 4 & 4 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 1 & 1 & \zeta_3 & \zeta_3^2 & \orbit{1}{1}{(12)} \\
+        \chi_3 & 1 & 1 & \zeta_3^2 & \zeta_3 & \orbit{1}{1}{(12)} \\
+        \chi_4 & 3 & -1 & 0 & 0 & \orbit{1}{1}{(1)}
+        \end{array}
+        $$
+      </p>
+      </details>
+        </p>
+
+      </details>
+
+      <details>
+        <summary>$\bQ(\zeta_3) \not\subset L$</summary>
+
+        <p> If $\bQ(\zeta_3) \not\subset L$ then the character table of $A_4$ over $L$ is
+        $$
+        \begin{array}{c|rrrr}
+        A_4 & 1 & (12)(34) & (123) & (132) \\
+        \# & 1 & 3 & 4 & 4 \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 \\
+        \chi_2 & 2 & 2 & -1 & -1 \\
+        \chi_3 & 3 & -1 & 0 & 0
+        \end{array}
+        $$
+        which has trivial action of $\Gal(L/K)$ as all irreducible characters have distinct dimensions.
+      </p>
+
+      <p>
+        The semilinear character table is thus:
+        $$
+        \begin{array}{c|rrrr|ccc}
+        A_4 & 1 & (12)(34) & (123) & (132) & & \\
+        \# & 1 & 3 & 4 & 4 & & m(\chi) & \fT(\chi) \\ \hline
+        \chi_1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+        \chi_2 & 2 & 2 & -1 & -1 & \orbit{1}{1}{(3)} \\
+        \chi_3 & 3 & -1 & 0 & 0 & \orbit{1}{1}{(1)}
+        \end{array}
+        $$
+      </p>
+      </details>
+
+      </p>
+      
+    </details>
+
+
+<details>
+<summary>$H = S_4$</summary>
+
+      <p>
+        We are in the case that $\sigma \colon G \rightarrow \Aut(L)$ is trivial, as covered on <a href="families.html">this</a> page.
+        </p>
+      <p>
+        Now a semilinear representation of $S_4$ over $L$ is the same thing as a linear representation of $S_4$ over $L$, and the semilinear character table is just the ordinary character table of $S_4$ over $L$.
+      </p>
+      <p>
+        All irreducible representations of $S_4$ are defined over $\mathbb{Q}$, and thus for any $L$ the character table is
+      </p>
+      $$
+\begin{array}{c|rrrrr}
+S_4 & 1 & (12) & (12)(34) & (123) & (1234) \\
+\# & 1 & 6 & 3 & 8 & 6 \\ \hline
+\chi_1 & 1 & 1 & 1 & 1 & 1 \\
+\chi_2 & 1 & -1 & 1 & 1 & -1 \\
+\chi_3 & 2 & 0 & 2 & -1 & 0 \\
+\chi_4 & 3 & 1 & -1 & 0 & -1 \\
+\chi_5 & 3 & -1 & -1 & 0 & 1
+\end{array}
+$$
+  </details>
+
+
+  </details>
+
+
+ 
+
+  <details>
+    <summary>$S_5$, the symmetric group of order $120$</summary>
+<p>
+    There are three options for $H$, namely $H = 1$, $H = A_5$, or $H = S_5$.
+</p>
+    <details>
+<summary>$H = 1$</summary>
+      
+      <p>
+        Here $\sigma \colon S_5 \rightarrow \Aut(L)$ is injective, and so as explained on <a href="families.html">this</a> page $L$ is the unique irreducible semilinear representation of $S_5$ over $L$. The semilinear character table is
+        $$
+        \begin{array}{c|r}
+        C_1 & 1 \\
+        \# & 1 \\ \hline
+        \chi_1 & 1
+        \end{array}
+        $$
+      </p>
+    </details>
+
+    <details>
+<summary>$H = A_5$</summary>
+
+      <p>There are first two cases for the character table of $A_5$ over $L$:
+
+      <details>
+        <summary>$\bQ(\sqrt{5}) \subset L$</summary>
+
+        <p> If $\bQ(\sqrt{5}) \subset L$ then the character table of $A_5$ over $L$ is
+        $$
+      \begin{array}{c|rrrrr}
+      A_5 & 1 & (12)(34) & (123) & (12345) & (13524) \\
+      \# & 1 & 15 & 20 & 12 & 12 \\ \hline
+      \chi_1 & 1 & 1 & 1 & 1 & 1 \\
+      \chi_2 & 3 & -1 & 0 & \eta & \eta' \\
+      \chi_3 & 3 & -1 & 0 & \eta' & \eta \\
+      \chi_4 & 4 & 0 & 1 & -1 & -1  \\
+      \chi_5 & 5 & 1 & -1 & 0 & 0
+      \end{array}
+      \qquad \eta = \tfrac{1+\sqrt5}{2},\quad \eta' = \tfrac{1-\sqrt5}{2}
+      $$
+        </p>
+
+        <p>
+          There are then two options for the $\Gal(L/K)$ action:
+
+          <details>
+        <summary>$\bQ(\sqrt{5}) \subset K$</summary>
+
+        <p> If $\bQ(\sqrt{5}) \subset K$ then the action of $\Gal(L/K)$ swaps the two characters of dimension $3$ and fixes all others, hence the semilinear character table is:
+        $$
+      \begin{array}{c|rrrrr|ccc}
+      A_5 & 1 & (12)(34) & (123) & (12345) & (13524) & & & \\
+      \# & 1 & 15 & 20 & 12 & 12 & & m(\chi) & \fT(\chi) \\ \hline
+      \chi_1 & 1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+      \chi_2 & 3 & -1 & 0 & \eta & \eta' & \orbit{2}{1}{(2)} \\
+      \chi_3 & 3 & -1 & 0 & \eta' & \eta & \\
+      \chi_4 & 4 & 0 & 1 & -1 & -1 & \orbit{1}{1}{(1)} \\
+      \chi_5 & 5 & 1 & -1 & 0 & 0 & \orbit{1}{1}{(1)} 
+      \end{array}
+      $$
+      because all $m(\chi)$ are trivial for $S_5$, as discussed on <a href="families.html">this</a> page.
+      </p>
+      </details>
+
+      <details>
+        <summary>$\bQ(\sqrt{5}) \not\subset K$</summary>
+
+        <p> If $\bQ(\sqrt{5}) \not\subset K$ then the action of $\Gal(L/K)$ fixes all characters, hence the semilinear character table is:
+        $$
+      \begin{array}{c|rrrrr|ccc}
+      A_5 & 1 & (12)(34) & (123) & (12345) & (13524) & & & \\
+      \# & 1 & 15 & 20 & 12 & 12 & & m(\chi) & \fT(\chi) \\ \hline
+      \chi_1 & 1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)} \\
+      \chi_2 & 3 & -1 & 0 & \eta & \eta' & \orbit{1}{1}{(12)} \\
+      \chi_3 & 3 & -1 & 0 & \eta' & \eta & \orbit{1}{1}{(12)} \\
+      \chi_4 & 4 & 0 & 1 & -1 & -1 & \orbit{1}{1}{(1)} \\
+      \chi_5 & 5 & 1 & -1 & 0 & 0 & \orbit{1}{1}{(1)} 
+      \end{array}
+      $$
+      because all $m(\chi)$ are trivial for $S_5$, as discussed on <a href="families.html">this</a> page.
+      </p>
+      </details>
+        </p>
+
+      </details>
+
+      <details>
+        <summary>$\bQ(\sqrt{5}) \not\subset L$</summary>
+
+        <p> If $\bQ(\sqrt{5}) \not\subset L$ then the character table of $A_5$ over $L$ is
+        $$
+      \begin{array}{c|rrrrr}
+      A_5 & 1 & (12)(34) & (123) & (12345) & (13524) \\
+      \# & 1 & 15 & 20 & 12 & 12 \\ \hline
+      \chi_1 & 1 & 1 & 1 & 1 & 1 \\
+      \chi_2 & 4 & 0 & 1 & -1 & -1  \\
+      \chi_3 & 5 & 1 & -1 & 0 & 0 \\
+      \chi_4 & 6 & -2 & 0 & 1 & 1
+      \end{array}
+      $$
+      </p>
+
+      <p>
+        The action of $\Gal(L/K)$ is trivial (as all characters have distinct dimensions), hence the semilinear character table is:
+        $$
+      \begin{array}{c|rrrrr|ccc}
+      A_5 & 1 & (12)(34) & (123) & (12345) & (13524) & & & \\
+      \# & 1 & 15 & 20 & 12 & 12 & & m(\chi) & \fT(\chi) \\ \hline
+      \chi_1 & 1 & 1 & 1 & 1 & 1 & \orbit{1}{1}{(1)}\\
+      \chi_2 & 4 & 0 & 1 & -1 & -1 & \orbit{1}{1}{(1)} \\
+      \chi_3 & 5 & 1 & -1 & 0 & 0 & \orbit{1}{1}{(1)} \\
+      \chi_4 & 6 & -2 & 0 & 1 & 1 & \orbit{1}{1}{(3)} 
+      \end{array}
+      $$
+      because all $m(\chi)$ are trivial for $S_5$, as discussed on <a href="families.html">this</a> page.
+      </p>
+      </details>
+
+      </p>
+      
+    </details>
+
+    <details>
+<summary>$H = S_5$</summary>
+
+      <p>
+        We are in the case that $\sigma \colon G \rightarrow \Aut(L)$ is trivial, as covered on <a href="families.html">this</a> page.
+        </p>
+      <p>
+        Now a semilinear representation of $S_5$ over $L$ is the same thing as a linear representation of $S_5$ over $L$, and the semilinear character table is just the ordinary character table of $S_5$ over $L$.
+      </p>
+      <p>
+        All irreducible representations of $S_5$ are defined over $\mathbb{Q}$, and thus for any $L$ the character table is
+      </p>
+      $$
+      \begin{array}{c|rrrrrrr}
+      S_5 & 1 & (12) & (12)(34) & (123) & (123)(45) & (1234) & (12345) \\
+      \# & 1 & 10 & 15 & 20 & 20 & 30 & 24 \\ \hline
+      \chi_1 & 1 & 1 & 1 & 1 & 1 & 1 & 1 \\
+      \chi_2 & 1 & -1 & 1 & 1 & -1 & -1 & 1 \\
+      \chi_3 & 4 & 2 & 0 & 1 & -1 & 0 & -1 \\
+      \chi_4 & 4 & -2 & 0 & 1 & 1 & 0 & -1 \\
+      \chi_5 & 5 & 1 & 1 & -1 & 1 & -1 & 0 \\
+      \chi_6 & 5 & -1 & 1 & -1 & -1 & 1 & 0  \\
+      \chi_7 & 6 & 0 & -2 & 0 & 0 & 0 & 1 
+      \end{array}
+      $$
+  </details>
+
+  </details>
+
+  <hr>
+
+  <p>The tables on this page were computed with the help of <a href="https://www.lsgnt-cdt.ac.uk/students/year/2024">Simón Alonso</a> and <a href="https://zachary-feng.github.io" >Zach Feng</a>.</p>
+    
+  <p>It was a lot of fun! <a href="einruhr.jpg">Here</a> we are in action.</p>
+
+  <p>If you compute the semilinear character tables for a group not on this list, get in touch to add it to the list!</p>
+
+  <!-- ============ Page content ends here ============ -->
+</main>
+
+<footer id="site-footer"></footer>
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Some Families</title>
+
+  <!-- Keep this block the same on every page -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="config.js"></script>
+  <script defer src="assets/site.js"></script>
+</head>
+<body>
+<header id="site-header"></header>
+
+<main>
+  <!-- ============ Page content starts here ============ -->
+
+  <h1>Some Families</h1>
+
+  <p>Here we list some general cases where the semilinear character table can be determined.</p>
+
+ 
+  <details>
+    <summary>When $\sigma \colon G \rightarrow \Aut(L)$ is Trivial</summary>
+
+    <p>When $\sigma \colon G \rightarrow \Aut(L)$ is trivial, $H = G$, and the character table is simply the ordinary character table of $G$ over $L$.</p>
+
+    <p>In particular, all orbits are singletons and all semilinear Schur indices are $1$, and so in this case we typically omit these from the table.</p>
+
+    <p>There is no assumption that $L$ is algebraically closed, or a splitting field for $G$, and so this character table may differ from the character table over $\C$.</p>
+      
+    <p>
+      However, the character table over $L$ is fully computable from the character table over $\C$, using the theory of (classical) Schur indices, for which there are algorithms to determine.
+    </p>
+  </details>
+
+  <details>
+    <summary>When $\sigma \colon G \rightarrow \Aut(L)$ is Injective</summary>
+
+    <p>When $\sigma \colon G \rightarrow \Aut(L)$ is injective, $H = 1$, and so the character table is simply
+    $$
+    \begin{array}{c|r}
+    H & 1 \\
+    \text{size} & 1 \\ \hline
+    \chi_1 & 1
+    \end{array}
+    $$
+    </p>
+
+    <p>In other words, there is only one irreducible semilinear representation of $G$ over $L$, which is $L$ with its natural action of $G$.</p>
+  </details>
+
+  <details>
+    <summary>Split Groups</summary>
+
+    <p>As is always true for finite $G$, $\sigma \colon G \rightarrow \Aut(L)$ induces a surjection $G \twoheadrightarrow \Gal(L/K)$.</p>
+
+    <p>
+      Suppose that the exact sequence 
+      $$
+          1 \rightarrow H \xrightarrow{\iota} G \rightarrow \Gal(L/K) \rightarrow 1
+      $$
+      is left-split, meaning that there is some $s \colon G \rightarrow H$ with $s \circ \iota = \mathrm{id}_H$.
+    </p>
+
+    <p>
+      In other words, $H$ has a direct complement in $G$. 
+    </p>
+
+    <p>
+      Then $G = H \times N$ for some normal subgroup $N$, with $\sigma|_N \colon N \rightarrow \Gal(L/K)$ an isomorphism.
+    </p>
+
+    <p>
+        In this case, the $\Gal(L/K)$ action on $\Irr_L(H)$ is the ordinary Galois action, and the semilinear Schur index $m(\chi)$ is the classical Schur index for the field extension $L/K$.
+    </p>
+
+    <p>
+      The resulting irreducible semilinear characters are the same as $\Irr_K(H)$, the <em>linear</em> irreducible characters of $H$ over $K$.
+    </p>
+
+    <p>
+      This generalises the previous example, when $\sigma \colon G \rightarrow \Aut(L)$ is injective.
+    </p>
+
+    <p>
+      A reference for these facts is Section 6 of <a href="https://arxiv.org/abs/2511.04296"> <em>Character Theory for Semilinear Representations</em></a>.
+    </p>
+  </details>
+
+  <details>
+    <summary>Cyclic Groups</summary>
+
+    <p>
+      Suppose that $G = C_n = \langle x \rangle$ is cyclic, and $H = \langle y \rangle$ where $y = x^k$ for some divisor $k \mid n$.
+    </p>
+
+    <p>
+      The orbits are the ordinary $\Gal(L/K)$-orbits.
+    </p>
+
+    <p>
+      Given $\chi \in \Irr_L(H)$, suppose that $\chi$ splits into linear characters $\psi_1, ..., \psi_r$ over $\overline{L}$, and let $\zeta \coloneqq \psi_i(y) \in \overline{L}$ for some $i$ (the choice doesn't matter).
+    </p>
+
+    <p>
+      Then $m(\chi) = 1$ if and only if $\zeta \in N_{L(\zeta) / K(\zeta)}(L(\zeta)^{\times})$. 
+    </p>
+
+    <p>
+      If $L / K$ has prime degree this determines everything, as in this case $m(\chi) \neq 1$ forces $m(\chi) = [L:K]$.
+    </p>
+
+    <p>
+      More generally, $m(\chi)$ is the index of the cyclic algebra $(L(\zeta)/K(\zeta), \tau, \zeta)$, where $\tau \in \Gal(L(\zeta) / K(\zeta))$ is the automorphism of $L(\zeta)$ which acts trivially on $\zeta$ and by $\sigma(x)^t$ on $L$, where $t = \deg(m_{\zeta, K}) / \deg(m_{\zeta, L})$ is the ratio of the degrees of the minimal polynomials of $\zeta$ over $K$ and $L$.
+    </p>
+
+    <p>
+      For example, if $L$ is a local or global field, such as a number field, then $m(\chi)$ is simply the order of $\zeta$ in
+      $$
+        K(\zeta)^{\times} / N_{L(\zeta) / K(\zeta)}(L(\zeta)^{\times}).
+      $$
+    </p>
+
+    <p>
+      For a good worked example, see the case of $G = C_8$ on the <a href="groupsofsmallorder.html">small group examples</a> page.
+    </p>
+
+    <p>
+      Reference: <a href="https://arxiv.org/abs/2611.23162"> <em>A Normal Form for Invertible Semilinear Maps and the Category of Isocrystals Over a Finite Field</em></a>.
+    </p>
+  </details>
+
+  <details>
+    <summary>Simple Groups</summary>
+  
+    <p>
+      If $G$ is simple, then there are two options for the normal subgroup $H$.
+    </p>
+
+    <p>
+      If $H = 1$ then we are in the case that $\sigma$ is injective above.
+    </p>
+
+    <p>
+      If $H = G$, then we are in the case that $\sigma$ is trivial above.
+    </p>
+
+    <p>
+      We thus see that working out the semilinear character tables for simple groups reduces immediately to the linear theory.
+    </p>
+
+  </details>
+
+  <details>
+    <summary>Symmetric Groups</summary>
+
+    <p>
+    The case where $G = S_4$ is dealt with in the <a href="groupsofsmallorder.html">small group examples</a> page.
+    </p>
+
+    <p>
+      If $G = S_n$ for $n \geq 3$ and $n \neq 4$, then there are three distinct options for the normal subgroup $H$.
+    </p>
+
+    <p>
+      If $H = 1$ or $H = S_n$ then these are covered by the cases when $\sigma$ is injective and trivial above.
+    </p>
+
+    <p>
+      Otherwise, $H = A_n$. In this case, it is a result that all $m(\chi) = 1$.
+    </p>
+
+    <p>
+      The $\Gal(L/K)$ action can be seen from looking at the character table of $A_n$ over $L$.
+    </p>
+
+    <p>This allows for an immediate determination of the semilinear character table.</p>
+
+    <p>For example, the case of $G = S_5$ is dealt with on the <a href="groupsofsmallorder.html">small group examples</a> page.</p>
+
+    <p>A reference for the fact that $m(\chi) = 1$ when $H = A_n$ is <a href="https://arxiv.org/abs/2611.24427"> <em>Dyson's Tenfold Way, Revisited</em></a>.</p>
+    
+  </details>
+
+  <!-- ============ Page content ends here ============ -->
+</main>
+
+<footer id="site-footer"></footer>
+</body>
+</html>
